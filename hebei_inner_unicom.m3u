@@ -2,13 +2,15 @@
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 http://119.251.35.206:4000/udp/239.253.92.83:8012
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
+http://60.4.28.38:8077/rtp/239.253.92.83:8012
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 rtp://239.253.92.83:8012
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 rtp://239.253.92.254:6449
-#EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
-rtp://239.253.92.1:8101
 #EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
 http://119.251.35.206:4000/udp/239.253.92.190:6065
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
+http://60.4.28.38:8077/rtp/239.253.92.190:6065
 #EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
 rtp://239.253.92.190:6065
 #EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
@@ -30,8 +32,6 @@ rtp://239.253.92.55:8002
 #EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道",CCTV4K
 http://119.251.35.206:4000/udp/239.253.93.134:6631
 #EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道",CCTV4K
-http://119.251.35.206:4000/udp/239.253.94.43:6468
-#EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道",CCTV4K
 rtp://239.253.93.134:6631
 #EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道",CCTV4K
 rtp://239.253.94.43:6468
@@ -39,8 +39,6 @@ rtp://239.253.94.43:6468
 http://119.251.35.206:4000/udp/239.253.93.193:6371
 #EXTINF:-1 tvg-name="CCTV4美洲" group-title="央视频道",CCTV4美洲
 rtp://239.253.93.193:6371
-#EXTINF:-1 tvg-name="CCTV4欧洲" group-title="央视频道",CCTV4欧洲
-http://119.251.35.206:4000/udp/239.253.93.192:6370
 #EXTINF:-1 tvg-name="CCTV4欧洲" group-title="央视频道",CCTV4欧洲
 rtp://239.253.93.192:6370
 #EXTINF:-1 tvg-name="CCTV5" group-title="央视频道",CCTV5
@@ -54,23 +52,19 @@ http://119.251.35.206:4000/udp/239.253.92.82:8013
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视频道",CCTV5+
 rtp://239.253.92.82:8013
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6
-http://119.251.35.206:4000/udp/239.253.92.193:6058
-#EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6
 rtp://239.253.92.193:6058
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视频道",CCTV6
 rtp://239.253.92.63:6009
 #EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
 http://119.251.35.206:4000/udp/239.253.92.194:6059
 #EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
+http://119.251.35.206:4000/udp/239.253.93.86:6252
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
 http://60.4.28.38:8077/rtp/239.253.92.194:6059
 #EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
 rtp://239.253.92.194:6059
-#EXTINF:-1 tvg-name="CCTV7" group-title="央视频道",CCTV7
-rtp://239.253.93.86:6252
 #EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
 http://119.251.35.206:4000/udp/239.253.92.195:6060
-#EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
-http://60.4.28.38:8077/rtp/239.253.92.195:6060
 #EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
 rtp://239.253.92.195:6060
 #EXTINF:-1 tvg-name="CCTV8" group-title="央视频道",CCTV8
@@ -80,19 +74,17 @@ rtp://239.253.93.230:6570
 #EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
 http://119.251.35.206:4000/udp/239.253.92.107:6020
 #EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
-http://60.4.28.38:8077/rtp/239.253.92.107:6020
-#EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
 rtp://239.253.92.107:6020
 #EXTINF:-1 tvg-name="CCTV9" group-title="央视频道",CCTV9
 rtp://239.253.92.9:8004
 #EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
 http://119.251.35.206:4000/udp/239.253.92.196:6061
 #EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
+http://119.251.35.206:4000/udp/239.253.93.87:6253
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
 rtp://239.253.92.196:6061
 #EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
 rtp://239.253.93.87:6253
-#EXTINF:-1 tvg-name="CCTV10" group-title="央视频道",CCTV10
-rtp://239.253.92.58:8005
 #EXTINF:-1 tvg-name="CCTV11" group-title="央视频道",CCTV11
 http://119.251.35.206:4000/udp/239.253.93.153:6321
 #EXTINF:-1 tvg-name="CCTV11" group-title="央视频道",CCTV11
@@ -109,6 +101,8 @@ http://119.251.35.206:4000/udp/239.253.93.88:6254
 http://60.4.28.38:8077/rtp/239.253.92.197:6062
 #EXTINF:-1 tvg-name="CCTV12" group-title="央视频道",CCTV12
 rtp://239.253.92.197:6062
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13
+http://119.251.35.206:4000/udp/239.253.92.13:8008
 #EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13
 http://60.4.28.38:8077/rtp/239.253.92.13:8008
 #EXTINF:-1 tvg-name="CCTV13" group-title="央视频道",CCTV13
@@ -145,18 +139,16 @@ rtp://239.253.93.150:6318
 rtp://239.253.93.151:6319
 #EXTINF:-1 tvg-name="CCTV164K" group-title="央视频道",CCTV164K
 rtp://239.253.92.117:6101
-#EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央视频道",CCTV兵器科技
-http://60.4.28.38:8077/rtp/239.253.93.47:6435
-#EXTINF:-1 tvg-name="CCTV风云足球" group-title="央视频道",CCTV风云足球
-http://60.4.28.38:8077/rtp/239.253.93.254:6432
 #EXTINF:-1 tvg-name="CCTV女性时尚" group-title="央视频道",CCTV女性时尚
 http://60.4.28.38:8077/rtp/239.253.92.144:6114
+#EXTINF:-1 tvg-name="CCTV世界地理" group-title="央视频道",CCTV世界地理
+http://60.4.28.38:8077/rtp/239.253.92.131:6113
 #EXTINF:-1 tvg-name="CCTV央视台球" group-title="央视频道",CCTV央视台球
 http://60.4.28.38:8077/rtp/239.253.93.231:6409
 #EXTINF:-1 tvg-name="CGTN" group-title="央视频道",CGTN
-http://119.251.35.206:4000/udp/239.253.92.15:8011
-#EXTINF:-1 tvg-name="CGTN" group-title="央视频道",CGTN
 rtp://239.253.92.15:8011
+#EXTINF:-1 tvg-name="CGTN阿拉伯语" group-title="央视频道",CGTN阿拉伯语
+http://119.251.35.206:4000/udp/239.253.93.198:6376
 #EXTINF:-1 tvg-name="CGTN阿拉伯语" group-title="央视频道",CGTN阿拉伯语
 http://60.4.28.38:8077/rtp/239.253.93.198:6376
 #EXTINF:-1 tvg-name="CGTN阿语" group-title="央视频道",CGTN阿语
@@ -179,10 +171,10 @@ http://60.4.28.38:8077/rtp/239.253.93.195:6373
 rtp://239.253.93.195:6373
 #EXTINF:-1 tvg-name="CGTN西班牙语" group-title="央视频道",CGTN西班牙语
 http://119.251.35.206:4000/udp/239.253.93.196:6374
+#EXTINF:-1 tvg-name="CGTN西班牙语" group-title="央视频道",CGTN西班牙语
+http://60.4.28.38:8077/rtp/239.253.93.196:6374
 #EXTINF:-1 tvg-name="CGTN西语" group-title="央视频道",CGTN西语
 rtp://239.253.93.196:6374
-#EXTINF:-1 tvg-name="CGTN英文记录" group-title="央视频道",CGTN英文记录
-http://119.251.35.206:4000/udp/239.253.93.195:6373
 #EXTINF:-1 tvg-name="CGTN英语" group-title="央视频道",CGTN英语
 http://60.4.28.38:8077/rtp/239.253.92.15:8011
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
@@ -190,9 +182,9 @@ http://119.251.35.206:4000/udp/239.253.92.209:6566
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
 http://119.251.35.206:4000/udp/239.253.93.90:6256
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
-rtp://239.253.92.209:6566
+http://60.4.28.38:8077/rtp/239.253.92.209:6566
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
-rtp://239.253.93.90:6256
+rtp://239.253.92.209:6566
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
 http://119.251.35.206:4000/udp/239.253.92.87:8014
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
@@ -228,9 +220,9 @@ rtp://239.253.92.89:8019
 #EXTINF:-1 tvg-name="东方卫视" group-title="卫视频道",东方卫视
 rtp://239.253.92.49:8038
 #EXTINF:-1 tvg-name="东方卫视4K" group-title="卫视频道",东方卫视4K
+http://119.251.35.206:4000/udp/239.253.93.43:6646
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="卫视频道",东方卫视4K
 rtp://239.253.93.43:6646
-#EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
-http://119.251.35.206:4000/udp/239.253.92.201:6146
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
 rtp://239.253.92.201:6146
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
@@ -245,6 +237,8 @@ http://119.251.35.206:4000/udp/239.253.94.33:6633
 rtp://239.253.94.33:6633
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
 rtp://239.253.92.48:8053
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://119.251.35.206:4000/udp/239.253.92.206:8108
 #EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道",广东卫视
 rtp://239.253.92.206:8108
 #EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道",广东卫视
@@ -276,13 +270,13 @@ rtp://239.253.92.154:6011
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 http://119.251.35.206:4000/udp/239.253.92.85:8016
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-http://60.4.28.38:8077/rtp/239.253.92.85:8016
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 rtp://239.253.92.85:8016
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 rtp://239.253.92.50:8032
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
 http://119.251.35.206:4000/udp/239.253.92.137:6144
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://60.4.28.38:8077/rtp/239.253.92.137:6144
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
 rtp://239.253.92.137:6144
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道",河南卫视
@@ -290,11 +284,11 @@ rtp://239.253.92.33:8031
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
 http://119.251.35.206:4000/udp/239.253.92.210:6567
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://119.251.35.206:4000/udp/239.253.93.91:6257
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
 http://60.4.28.38:8077/rtp/239.253.92.210:6567
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
 rtp://239.253.92.210:6567
-#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
-rtp://239.253.93.91:6257
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
 http://119.251.35.206:4000/udp/239.253.92.84:8015
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
@@ -319,8 +313,6 @@ http://119.251.35.206:4000/udp/239.253.93.39:6644
 rtp://239.253.93.39:6644
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
 http://119.251.35.206:4000/udp/239.253.92.19:6145
-#EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
-http://60.4.28.38:8077/rtp/239.253.92.19:6145
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
 rtp://239.253.92.19:6145
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
@@ -408,17 +400,15 @@ rtp://239.253.94.55:6584
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
 http://119.251.35.206:4000/udp/239.253.92.16:6043
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
-http://60.4.28.38:8077/rtp/239.253.92.16:6043
-#EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
 rtp://239.253.92.16:6043
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
 rtp://239.253.92.73:8033
 #EXTINF:-1 tvg-name="四川卫视4K" group-title="卫视频道",四川卫视4K
+http://119.251.35.206:4000/udp/239.253.93.45:6647
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="卫视频道",四川卫视4K
 rtp://239.253.93.45:6647
 #EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
 http://119.251.35.206:4000/udp/239.253.92.91:8021
-#EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
-http://60.4.28.38:8077/rtp/239.253.92.91:8021
 #EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
 rtp://239.253.92.91:8021
 #EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
@@ -442,6 +432,8 @@ http://119.251.35.206:4000/udp/239.253.92.120:6649
 #EXTINF:-1 tvg-name="延边卫视" group-title="卫视频道",延边卫视
 rtp://239.253.92.120:6649
 #EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://119.251.35.206:4000/udp/239.253.92.28:8030
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道",云南卫视
 rtp://239.253.92.28:8030
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
 http://119.251.35.206:4000/udp/239.253.92.90:8020
@@ -450,13 +442,13 @@ rtp://239.253.92.90:8020
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
 rtp://239.253.92.72:8023
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="卫视频道",浙江卫视4K
+http://119.251.35.206:4000/udp/239.253.93.41:6645
+#EXTINF:-1 tvg-name="浙江卫视4K" group-title="卫视频道",浙江卫视4K
 rtp://239.253.93.41:6645
 #EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
 rtp://239.253.93.4:6157
 #EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
 http://119.251.35.206:4000/udp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
-http://60.4.28.38:8077/rtp/239.253.93.5:6158
 #EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
 rtp://239.253.93.5:6158
 #EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
@@ -468,23 +460,23 @@ http://119.251.35.206:4000/udp/239.253.92.122:6016
 #EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
 rtp://239.253.92.122:6016
 #EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
 rtp://239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
+http://119.251.35.206:4000/udp/239.253.92.123:6017
 #EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
 rtp://239.253.92.123:6017
 #EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
 rtp://239.253.92.223:8113
 #EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
 http://119.251.35.206:4000/udp/239.253.92.223:8113
-#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
-http://60.4.28.38:8077/rtp/239.253.92.223:8113
 #EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
 http://119.251.35.206:4000/udp/239.253.94.28:6627
 #EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
 rtp://239.253.94.28:6627
 #EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
 http://119.251.35.206:4000/udp/239.253.92.222:8112
-#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.222:8112
 #EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
 rtp://239.253.92.222:8112
 #EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
@@ -504,6 +496,8 @@ rtp://239.253.93.13:6166
 #EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
 http://119.251.35.206:4000/udp/239.253.93.11:6164
 #EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
+http://60.4.28.38:8077/rtp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
 rtp://239.253.93.11:6164
 #EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
 http://119.251.35.206:4000/udp/239.253.92.172:6002
@@ -512,15 +506,17 @@ http://60.4.28.38:8077/rtp/239.253.92.172:6002
 #EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
 rtp://239.253.92.172:6002
 #EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
-http://119.251.35.206:4000/udp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
 rtp://239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北农民" group-title="河北本地",河北农民
+http://119.251.35.206:4000/udp/239.253.92.176:6006
 #EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
 http://60.4.28.38:8077/rtp/239.253.92.176:6006
 #EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
 rtp://239.253.92.176:6006
 #EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
 http://119.251.35.206:4000/udp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
+http://60.4.28.38:8077/rtp/239.253.92.174:6004
 #EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
 rtp://239.253.92.174:6004
 #EXTINF:-1 tvg-name="河北文旅" group-title="河北本地",河北文旅
@@ -530,11 +526,15 @@ rtp://239.253.92.173:6003
 #EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
 rtp://239.253.92.175:6005
 #EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
+http://119.251.35.206:4000/udp/239.253.92.173:6003
+#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
 http://60.4.28.38:8077/rtp/239.253.92.173:6003
 #EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
 rtp://239.253.93.170:6338
 #EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
 http://119.251.35.206:4000/udp/239.253.93.7:6160
+#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
+http://60.4.28.38:8077/rtp/239.253.93.7:6160
 #EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
 rtp://239.253.93.7:6160
 #EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
@@ -543,8 +543,6 @@ http://119.251.35.206:4000/udp/239.253.93.3:6154
 rtp://239.253.93.3:6154
 #EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
 http://119.251.35.206:4000/udp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
-http://60.4.28.38:8077/rtp/239.253.92.104:6221
 #EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
 rtp://239.253.92.104:6221
 #EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
@@ -555,8 +553,6 @@ http://119.251.35.206:4000/udp/239.253.92.166:6037
 rtp://239.253.92.164:6036
 #EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
 http://119.251.35.206:4000/udp/239.253.92.164:6036
-#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.164:6036
 #EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
 http://119.251.35.206:4000/udp/239.253.94.2:6601
 #EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
@@ -632,11 +628,11 @@ http://119.251.35.206:4000/udp/239.253.93.143:6311
 #EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
 http://60.4.28.38:8077/rtp/239.253.93.143:6311
 #EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
-http://60.4.28.38:8077/rtp/239.253.92.94:8121
+http://119.251.35.206:4000/udp/239.253.92.94:8121
 #EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
 rtp://239.253.92.94:8121
 #EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
-http://60.4.28.38:8077/rtp/239.253.92.93:8120
+http://119.251.35.206:4000/udp/239.253.92.93:8120
 #EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
 http://119.251.35.206:4000/udp/239.253.92.149:6035
 #EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
@@ -654,13 +650,19 @@ rtp://239.253.92.128:6028
 #EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
 http://119.251.35.206:4000/udp/239.253.92.126:6026
 #EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
+http://60.4.28.38:8077/rtp/239.253.92.126:6026
+#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
 rtp://239.253.92.126:6026
 #EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
 http://119.251.35.206:4000/udp/239.253.92.245:6089
 #EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.245:6089
+#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
 rtp://239.253.92.245:6089
 #EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
 http://119.251.35.206:4000/udp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
+http://60.4.28.38:8077/rtp/239.253.92.127:6027
 #EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
 rtp://239.253.92.127:6027
 #EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
@@ -671,8 +673,6 @@ http://60.4.28.38:8077/rtp/239.253.93.10:6163
 rtp://239.253.93.10:6163
 #EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
 http://119.251.35.206:4000/udp/239.253.93.8:6161
-#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
-http://60.4.28.38:8077/rtp/239.253.93.8:6161
 #EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
 rtp://239.253.93.8:6161
 #EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
@@ -698,9 +698,9 @@ http://60.4.28.38:8077/rtp/239.253.92.211:6069
 #EXTINF:-1 tvg-name="CETV1" group-title="教育频道",CETV1
 rtp://239.253.92.211:6069
 #EXTINF:-1 tvg-name="CETV2" group-title="教育频道",CETV2
-http://119.251.35.206:4000/udp/239.253.92.108:6136
+http://fn.122020.xyz:4000/udp/239.253.92.108:6136
 #EXTINF:-1 tvg-name="CETV2" group-title="教育频道",CETV2
-http://60.4.28.38:8077/rtp/239.253.92.108:6136
+http://119.251.35.206:4000/udp/239.253.92.108:6136
 #EXTINF:-1 tvg-name="CETV2" group-title="教育频道",CETV2
 rtp://239.253.92.108:6136
 #EXTINF:-1 tvg-name="CETV4" group-title="教育频道",CETV4
@@ -710,15 +710,13 @@ http://60.4.28.38:8077/rtp/239.253.92.200:6137
 #EXTINF:-1 tvg-name="CETV4" group-title="教育频道",CETV4
 rtp://239.253.92.200:6137
 #EXTINF:-1 tvg-name="CETV早期教育" group-title="教育频道",CETV早期教育
-http://119.251.35.206:4000/udp/239.253.93.164:6440
-#EXTINF:-1 tvg-name="CETV早期教育" group-title="教育频道",CETV早期教育
 http://60.4.28.38:8077/rtp/239.253.93.164:6440
 #EXTINF:-1 tvg-name="4K" group-title="其他频道",4K
 rtp://239.253.92.114:6187
 #EXTINF:-1 tvg-name="安平综合" group-title="其他频道",安平综合
-http://119.251.35.206:4000/udp/239.253.93.36:6189
-#EXTINF:-1 tvg-name="安平综合" group-title="其他频道",安平综合
 http://60.4.28.38:8077/rtp/239.253.93.36:6189
+#EXTINF:-1 tvg-name="安新电视" group-title="其他频道",安新电视
+http://60.4.28.38:8077/rtp/239.253.93.107:6274
 #EXTINF:-1 tvg-name="安新电视" group-title="其他频道",安新电视
 rtp://239.253.93.107:6274
 #EXTINF:-1 tvg-name="安新综合" group-title="其他频道",安新综合
@@ -727,12 +725,12 @@ http://119.251.35.206:4000/udp/239.253.93.107:6274
 rtp://239.253.93.171:6339
 #EXTINF:-1 tvg-name="柏乡综合" group-title="其他频道",柏乡综合
 http://119.251.35.206:4000/udp/239.253.93.171:6339
-#EXTINF:-1 tvg-name="柏乡综合" group-title="其他频道",柏乡综合
-http://60.4.28.38:8077/rtp/239.253.93.171:6339
 #EXTINF:-1 tvg-name="爆笑动漫" group-title="其他频道",爆笑动漫
 rtp://239.253.92.112:6013
 #EXTINF:-1 tvg-name="霸州新闻" group-title="其他频道",霸州新闻
 http://119.251.35.206:4000/udp/239.253.93.209:6387
+#EXTINF:-1 tvg-name="霸州综合" group-title="其他频道",霸州综合
+http://60.4.28.38:8077/rtp/239.253.93.209:6387
 #EXTINF:-1 tvg-name="霸州综合" group-title="其他频道",霸州综合
 rtp://239.253.93.209:6387
 #EXTINF:-1 tvg-name="北京纪实科教" group-title="其他频道",北京纪实科教
@@ -767,6 +765,8 @@ rtp://239.253.92.112:6116
 rtp://239.253.93.178:6346
 #EXTINF:-1 tvg-name="成安综合" group-title="其他频道",成安综合
 http://119.251.35.206:4000/udp/239.253.93.178:6346
+#EXTINF:-1 tvg-name="成安综合" group-title="其他频道",成安综合
+http://60.4.28.38:8077/rtp/239.253.93.178:6346
 #EXTINF:-1 tvg-name="赤城电视" group-title="其他频道",赤城电视
 http://119.251.35.206:4000/udp/239.253.93.160:6328
 #EXTINF:-1 tvg-name="赤城电视" group-title="其他频道",赤城电视
@@ -789,8 +789,6 @@ http://60.4.28.38:8077/rtp/239.253.92.230:6068
 rtp://239.253.92.230:6068
 #EXTINF:-1 tvg-name="大名电视" group-title="其他频道",大名电视
 rtp://239.253.93.186:6354
-#EXTINF:-1 tvg-name="大名新闻综合" group-title="其他频道",大名新闻综合
-http://119.251.35.206:4000/udp/239.253.93.186:6354
 #EXTINF:-1 tvg-name="党教" group-title="其他频道",党教
 rtp://239.253.92.125:6024
 #EXTINF:-1 tvg-name="电视指南" group-title="其他频道",电视指南
@@ -801,6 +799,8 @@ rtp://239.253.93.249:6427
 rtp://239.253.92.17:6078
 #EXTINF:-1 tvg-name="定兴电视" group-title="其他频道",定兴电视
 http://119.251.35.206:4000/udp/239.253.93.14:6167
+#EXTINF:-1 tvg-name="定兴电视" group-title="其他频道",定兴电视
+http://60.4.28.38:8077/rtp/239.253.93.14:6167
 #EXTINF:-1 tvg-name="定兴电视" group-title="其他频道",定兴电视
 rtp://239.253.93.14:6167
 #EXTINF:-1 tvg-name="第一剧场" group-title="其他频道",第一剧场
@@ -827,24 +827,20 @@ rtp://239.253.94.46:6575
 http://119.251.35.206:4000/udp/239.253.94.30:6629
 #EXTINF:-1 tvg-name="发现之旅" group-title="其他频道",发现之旅
 rtp://239.253.94.30:6629
+#EXTINF:-1 tvg-name="法治天地" group-title="其他频道",法治天地
+http://119.251.35.206:4000/udp/239.253.94.53:6582
 #EXTINF:-1 tvg-name="法制天地" group-title="其他频道",法制天地
 rtp://239.253.94.53:6582
 #EXTINF:-1 tvg-name="凤凰电影" group-title="其他频道",凤凰电影
 http://119.251.35.206:4000/udp/239.253.93.81:6247
 #EXTINF:-1 tvg-name="凤凰电影" group-title="其他频道",凤凰电影
 rtp://239.253.93.81:6247
-#EXTINF:-1 tvg-name="凤凰中文" group-title="其他频道",凤凰中文
-http://119.251.35.206:4000/udp/239.253.93.82:6248
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="其他频道",凤凰资讯
 http://119.251.35.206:4000/udp/239.253.93.83:6249
 #EXTINF:-1 tvg-name="丰南电视" group-title="其他频道",丰南电视
 http://119.251.35.206:4000/udp/239.253.92.231:6070
 #EXTINF:-1 tvg-name="丰南电视" group-title="其他频道",丰南电视
-http://60.4.28.38:8077/rtp/239.253.92.231:6070
-#EXTINF:-1 tvg-name="丰南电视" group-title="其他频道",丰南电视
 rtp://239.253.92.231:6070
-#EXTINF:-1 tvg-name="丰宁综合" group-title="其他频道",丰宁综合
-http://119.251.35.206:4000/udp/239.253.93.210:6388
 #EXTINF:-1 tvg-name="丰宁综合" group-title="其他频道",丰宁综合
 rtp://239.253.93.210:6388
 #EXTINF:-1 tvg-name="丰润电视" group-title="其他频道",丰润电视
@@ -857,8 +853,6 @@ http://119.251.35.206:4000/udp/239.253.93.251:6429
 rtp://239.253.93.251:6429
 #EXTINF:-1 tvg-name="风云剧场" group-title="其他频道",风云剧场
 rtp://239.253.92.22:6073
-#EXTINF:-1 tvg-name="风云音乐" group-title="其他频道",风云音乐
-http://119.251.35.206:4000/udp/239.253.93.253:6431
 #EXTINF:-1 tvg-name="风云音乐" group-title="其他频道",风云音乐
 rtp://239.253.93.253:6431
 #EXTINF:-1 tvg-name="风云音乐" group-title="其他频道",风云音乐
@@ -918,13 +912,15 @@ rtp://239.253.93.109:6276
 #EXTINF:-1 tvg-name="广平电视" group-title="其他频道",广平电视
 http://119.251.35.206:4000/udp/239.253.93.66:6231
 #EXTINF:-1 tvg-name="广平电视" group-title="其他频道",广平电视
+http://60.4.28.38:8077/rtp/239.253.93.66:6231
+#EXTINF:-1 tvg-name="广平电视" group-title="其他频道",广平电视
 rtp://239.253.93.66:6231
 #EXTINF:-1 tvg-name="广宗电视" group-title="其他频道",广宗电视
 http://119.251.35.206:4000/udp/239.253.93.50:6203
 #EXTINF:-1 tvg-name="广宗电视" group-title="其他频道",广宗电视
-http://60.4.28.38:8077/rtp/239.253.93.50:6203
-#EXTINF:-1 tvg-name="广宗电视" group-title="其他频道",广宗电视
 rtp://239.253.93.50:6203
+#EXTINF:-1 tvg-name="馆陶电视" group-title="其他频道",馆陶电视
+http://60.4.28.38:8077/rtp/239.253.93.115:6282
 #EXTINF:-1 tvg-name="馆陶综合" group-title="其他频道",馆陶综合
 http://119.251.35.206:4000/udp/239.253.93.115:6282
 #EXTINF:-1 tvg-name="故城电视" group-title="其他频道",故城电视
@@ -945,8 +941,6 @@ rtp://239.253.93.146:6314
 http://119.251.35.206:4000/udp/239.253.93.146:6314
 #EXTINF:-1 tvg-name="好享购物" group-title="其他频道",好享购物
 rtp://239.253.92.139:6032
-#EXTINF:-1 tvg-name="河南武术世界" group-title="其他频道",河南武术世界
-http://60.4.28.38:8077/rtp/239.253.93.46:6434
 #EXTINF:-1 tvg-name="怀旧剧场" group-title="其他频道",怀旧剧场
 http://119.251.35.206:4000/udp/239.253.93.252:6430
 #EXTINF:-1 tvg-name="怀旧剧场" group-title="其他频道",怀旧剧场
@@ -987,6 +981,8 @@ rtp://239.253.93.99:6265
 rtp://239.253.93.38:6191
 #EXTINF:-1 tvg-name="景县综合" group-title="其他频道",景县综合
 http://119.251.35.206:4000/udp/239.253.93.38:6191
+#EXTINF:-1 tvg-name="景县综合" group-title="其他频道",景县综合
+http://60.4.28.38:8077/rtp/239.253.93.38:6191
 #EXTINF:-1 tvg-name="井陉电视" group-title="其他频道",井陉电视
 rtp://239.253.93.205:6383
 #EXTINF:-1 tvg-name="井陉综合" group-title="其他频道",井陉综合
@@ -1002,17 +998,21 @@ http://119.251.35.206:4000/udp/239.253.92.103:6054
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="其他频道",金鹰纪实
 http://119.251.35.206:4000/udp/239.253.93.92:6258
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="其他频道",金鹰纪实
-http://60.4.28.38:8077/rtp/239.253.92.103:6054
-#EXTINF:-1 tvg-name="金鹰纪实" group-title="其他频道",金鹰纪实
 rtp://239.253.92.103:6054
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="其他频道",金鹰纪实
+rtp://239.253.93.92:6258
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="其他频道",金鹰卡通
 http://119.251.35.206:4000/udp/239.253.92.163:8055
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="其他频道",金鹰卡通
+http://60.4.28.38:8077/rtp/239.253.92.163:8055
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="其他频道",金鹰卡通
 rtp://239.253.92.163:8055
 #EXTINF:-1 tvg-name="晋州电视" group-title="其他频道",晋州电视
 rtp://239.253.93.156:6324
 #EXTINF:-1 tvg-name="晋州综合" group-title="其他频道",晋州综合
 http://119.251.35.206:4000/udp/239.253.93.156:6324
+#EXTINF:-1 tvg-name="晋州综合" group-title="其他频道",晋州综合
+http://60.4.28.38:8077/rtp/239.253.93.156:6324
 #EXTINF:-1 tvg-name="纪实人文" group-title="其他频道",纪实人文
 rtp://239.253.92.99:6013
 #EXTINF:-1 tvg-name="九屏直播" group-title="其他频道",九屏直播
@@ -1035,6 +1035,10 @@ rtp://239.253.92.140:6033
 http://119.251.35.206:4000/udp/239.253.93.100:6266
 #EXTINF:-1 tvg-name="聚鲨环球精选" group-title="其他频道",聚鲨环球精选
 rtp://239.253.93.100:6266
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="其他频道",卡酷少儿
+http://119.251.35.206:4000/udp/239.253.92.162:8054
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="其他频道",卡酷少儿
+http://60.4.28.38:8077/rtp/239.253.92.162:8054
 #EXTINF:-1 tvg-name="康保电视" group-title="其他频道",康保电视
 http://119.251.35.206:4000/udp/239.253.93.165:6333
 #EXTINF:-1 tvg-name="康保电视" group-title="其他频道",康保电视
@@ -1042,7 +1046,11 @@ rtp://239.253.93.165:6333
 #EXTINF:-1 tvg-name="快乐垂钓" group-title="其他频道",快乐垂钓
 http://119.251.35.206:4000/udp/239.253.93.213:6391
 #EXTINF:-1 tvg-name="快乐垂钓" group-title="其他频道",快乐垂钓
+http://60.4.28.38:8077/rtp/239.253.93.213:6391
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="其他频道",快乐垂钓
 rtp://239.253.93.213:6391
+#EXTINF:-1 tvg-name="宽城新闻" group-title="其他频道",宽城新闻
+http://60.4.28.38:8077/rtp/239.253.93.117:6019
 #EXTINF:-1 tvg-name="宽城综合" group-title="其他频道",宽城综合
 http://119.251.35.206:4000/udp/239.253.93.117:6019
 #EXTINF:-1 tvg-name="宽城综合" group-title="其他频道",宽城综合
@@ -1075,14 +1083,14 @@ rtp://239.253.94.48:6577
 rtp://239.253.93.167:6335
 #EXTINF:-1 tvg-name="临城新闻" group-title="其他频道",临城新闻
 http://119.251.35.206:4000/udp/239.253.93.167:6335
-#EXTINF:-1 tvg-name="临城新闻" group-title="其他频道",临城新闻
-http://60.4.28.38:8077/rtp/239.253.93.167:6335
 #EXTINF:-1 tvg-name="临时直播1" group-title="其他频道",临时直播1
 rtp://239.253.92.116:6029
 #EXTINF:-1 tvg-name="临时直播2" group-title="其他频道",临时直播2
 rtp://239.253.92.21:6226
 #EXTINF:-1 tvg-name="临时直播3" group-title="其他频道",临时直播3
 rtp://239.253.92.216:6227
+#EXTINF:-1 tvg-name="临时直播4" group-title="其他频道",临时直播4
+http://119.251.35.206:4000/udp/239.253.92.219:6228
 #EXTINF:-1 tvg-name="临时直播4" group-title="其他频道",临时直播4
 rtp://239.253.92.219:6228
 #EXTINF:-1 tvg-name="临时直播5" group-title="其他频道",临时直播5
@@ -1093,8 +1101,6 @@ rtp://239.253.94.29:6628
 http://119.251.35.206:4000/udp/239.253.94.29:6628
 #EXTINF:-1 tvg-name="临漳电视" group-title="其他频道",临漳电视
 http://119.251.35.206:4000/udp/239.253.93.84:6250
-#EXTINF:-1 tvg-name="临漳电视" group-title="其他频道",临漳电视
-http://60.4.28.38:8077/rtp/239.253.93.84:6250
 #EXTINF:-1 tvg-name="临漳电视" group-title="其他频道",临漳电视
 rtp://239.253.93.84:6250
 #EXTINF:-1 tvg-name="梨园" group-title="其他频道",梨园
@@ -1110,11 +1116,11 @@ http://119.251.35.206:4000/udp/239.253.93.174:6342
 #EXTINF:-1 tvg-name="隆尧电视" group-title="其他频道",隆尧电视
 http://119.251.35.206:4000/udp/239.253.93.65:6230
 #EXTINF:-1 tvg-name="隆尧电视" group-title="其他频道",隆尧电视
+http://60.4.28.38:8077/rtp/239.253.93.65:6230
+#EXTINF:-1 tvg-name="隆尧电视" group-title="其他频道",隆尧电视
 rtp://239.253.93.65:6230
 #EXTINF:-1 tvg-name="栾城电视" group-title="其他频道",栾城电视
 http://119.251.35.206:4000/udp/239.253.92.187:6051
-#EXTINF:-1 tvg-name="栾城电视" group-title="其他频道",栾城电视
-http://60.4.28.38:8077/rtp/239.253.92.187:6051
 #EXTINF:-1 tvg-name="栾城电视" group-title="其他频道",栾城电视
 rtp://239.253.92.187:6051
 #EXTINF:-1 tvg-name="滦南电视" group-title="其他频道",滦南电视
@@ -1142,9 +1148,13 @@ http://119.251.35.206:4000/udp/239.253.93.48:6201
 #EXTINF:-1 tvg-name="南宫电视" group-title="其他频道",南宫电视
 rtp://239.253.93.48:6201
 #EXTINF:-1 tvg-name="南和电视" group-title="其他频道",南和电视
+http://60.4.28.38:8077/rtp/239.253.93.80:6246
+#EXTINF:-1 tvg-name="南和电视" group-title="其他频道",南和电视
 rtp://239.253.93.80:6246
 #EXTINF:-1 tvg-name="南和综合" group-title="其他频道",南和综合
 http://119.251.35.206:4000/udp/239.253.93.80:6246
+#EXTINF:-1 tvg-name="南皮电视" group-title="其他频道",南皮电视
+http://60.4.28.38:8077/rtp/239.253.93.149:6317
 #EXTINF:-1 tvg-name="南皮电视" group-title="其他频道",南皮电视
 rtp://239.253.93.149:6317
 #EXTINF:-1 tvg-name="南皮综合" group-title="其他频道",南皮综合
@@ -1180,8 +1190,6 @@ rtp://239.253.92.247:6091
 #EXTINF:-1 tvg-name="迁西综合" group-title="其他频道",迁西综合
 http://119.251.35.206:4000/udp/239.253.92.247:6091
 #EXTINF:-1 tvg-name="汽摩" group-title="其他频道",汽摩
-http://119.251.35.206:4000/udp/239.253.92.46:6110
-#EXTINF:-1 tvg-name="汽摩" group-title="其他频道",汽摩
 rtp://239.253.92.46:6110
 #EXTINF:-1 tvg-name="清河电视" group-title="其他频道",清河电视
 http://119.251.35.206:4000/udp/239.253.93.44:6197
@@ -1189,8 +1197,6 @@ http://119.251.35.206:4000/udp/239.253.93.44:6197
 rtp://239.253.93.44:6197
 #EXTINF:-1 tvg-name="青县电视" group-title="其他频道",青县电视
 http://119.251.35.206:4000/udp/239.253.93.139:6307
-#EXTINF:-1 tvg-name="青县电视" group-title="其他频道",青县电视
-http://60.4.28.38:8077/rtp/239.253.93.139:6307
 #EXTINF:-1 tvg-name="青县电视" group-title="其他频道",青县电视
 rtp://239.253.93.139:6307
 #EXTINF:-1 tvg-name="清苑电视" group-title="其他频道",清苑电视
@@ -1203,6 +1209,8 @@ rtp://239.253.93.158:6326
 http://119.251.35.206:4000/udp/239.253.93.31:6184
 #EXTINF:-1 tvg-name="曲阳电视" group-title="其他频道",曲阳电视
 rtp://239.253.93.31:6184
+#EXTINF:-1 tvg-name="曲阳电视台" group-title="其他频道",曲阳电视台
+http://60.4.28.38:8077/rtp/239.253.93.31:6184
 #EXTINF:-1 tvg-name="曲周电视" group-title="其他频道",曲周电视
 rtp://239.253.93.54:6207
 #EXTINF:-1 tvg-name="饶阳电视" group-title="其他频道",饶阳电视
@@ -1214,7 +1222,7 @@ http://60.4.28.38:8077/rtp/239.253.93.40:6193
 #EXTINF:-1 tvg-name="任泽电视" group-title="其他频道",任泽电视
 rtp://239.253.93.145:6313
 #EXTINF:-1 tvg-name="容城电视" group-title="其他频道",容城电视
-http://119.251.35.206:4000/udp/239.253.93.110:6277
+http://60.4.28.38:8077/rtp/239.253.93.110:6277
 #EXTINF:-1 tvg-name="容城电视" group-title="其他频道",容城电视
 rtp://239.253.93.110:6277
 #EXTINF:-1 tvg-name="三佳购物" group-title="其他频道",三佳购物
@@ -1256,19 +1264,13 @@ rtp://239.253.92.131:6113
 #EXTINF:-1 tvg-name="世界地理" group-title="其他频道",世界地理
 rtp://239.253.92.113:8066
 #EXTINF:-1 tvg-name="双滦电视" group-title="其他频道",双滦电视
-http://60.4.28.38:8077/rtp/239.253.92.147:6224
-#EXTINF:-1 tvg-name="双滦电视" group-title="其他频道",双滦电视
 rtp://239.253.92.147:6224
 #EXTINF:-1 tvg-name="双滦新闻" group-title="其他频道",双滦新闻
 http://119.251.35.206:4000/udp/239.253.92.147:6224
 #EXTINF:-1 tvg-name="书画" group-title="其他频道",书画
-http://119.251.35.206:4000/udp/239.253.93.214:6392
-#EXTINF:-1 tvg-name="书画" group-title="其他频道",书画
 rtp://239.253.93.214:6392
 #EXTINF:-1 tvg-name="顺平电视" group-title="其他频道",顺平电视
 http://119.251.35.206:4000/udp/239.253.93.148:6316
-#EXTINF:-1 tvg-name="顺平电视" group-title="其他频道",顺平电视
-http://60.4.28.38:8077/rtp/239.253.93.148:6316
 #EXTINF:-1 tvg-name="顺平电视" group-title="其他频道",顺平电视
 rtp://239.253.93.148:6316
 #EXTINF:-1 tvg-name="四海钓鱼" group-title="其他频道",四海钓鱼
@@ -1277,6 +1279,8 @@ http://119.251.35.206:4000/udp/239.253.93.243:6421
 rtp://239.253.93.243:6421
 #EXTINF:-1 tvg-name="肃宁电视" group-title="其他频道",肃宁电视
 http://119.251.35.206:4000/udp/239.253.93.152:6320
+#EXTINF:-1 tvg-name="肃宁电视" group-title="其他频道",肃宁电视
+http://60.4.28.38:8077/rtp/239.253.93.152:6320
 #EXTINF:-1 tvg-name="肃宁电视" group-title="其他频道",肃宁电视
 rtp://239.253.93.152:6320
 #EXTINF:-1 tvg-name="唐钢电视" group-title="其他频道",唐钢电视
@@ -1290,19 +1294,25 @@ http://119.251.35.206:4000/udp/239.253.93.30:6183
 #EXTINF:-1 tvg-name="陶瓷" group-title="其他频道",陶瓷
 http://119.251.35.206:4000/udp/239.253.92.221:6152
 #EXTINF:-1 tvg-name="陶瓷" group-title="其他频道",陶瓷
+http://119.251.35.206:4000/udp/239.253.93.237:6415
+#EXTINF:-1 tvg-name="陶瓷" group-title="其他频道",陶瓷
 rtp://239.253.92.221:6152
 #EXTINF:-1 tvg-name="天元围棋" group-title="其他频道",天元围棋
 http://119.251.35.206:4000/udp/239.253.93.211:6389
 #EXTINF:-1 tvg-name="天元围棋" group-title="其他频道",天元围棋
-http://60.4.28.38:8077/rtp/239.253.93.211:6389
-#EXTINF:-1 tvg-name="天元围棋" group-title="其他频道",天元围棋
 rtp://239.253.93.211:6389
+#EXTINF:-1 tvg-name="望都电视" group-title="其他频道",望都电视
+http://119.251.35.206:4000/udp/239.253.93.32:6185
+#EXTINF:-1 tvg-name="望都电视" group-title="其他频道",望都电视
+http://60.4.28.38:8077/rtp/239.253.93.32:6185
 #EXTINF:-1 tvg-name="望都电视" group-title="其他频道",望都电视
 rtp://239.253.93.32:6185
 #EXTINF:-1 tvg-name="围场综合" group-title="其他频道",围场综合
 http://119.251.35.206:4000/udp/239.253.92.101:6080
 #EXTINF:-1 tvg-name="围场综合" group-title="其他频道",围场综合
 rtp://239.253.92.101:6080
+#EXTINF:-1 tvg-name="卫生健康" group-title="其他频道",卫生健康
+http://119.251.35.206:4000/udp/239.253.94.38:6636
 #EXTINF:-1 tvg-name="卫生健康" group-title="其他频道",卫生健康
 rtp://239.253.94.38:6636
 #EXTINF:-1 tvg-name="魏县电视" group-title="其他频道",魏县电视
@@ -1315,6 +1325,8 @@ http://119.251.35.206:4000/udp/239.253.93.118:6466
 rtp://239.253.93.118:6466
 #EXTINF:-1 tvg-name="文安电视" group-title="其他频道",文安电视
 rtp://239.253.93.111:6278
+#EXTINF:-1 tvg-name="文化精品" group-title="其他频道",文化精品
+http://119.251.35.206:4000/udp/239.253.93.175:6439
 #EXTINF:-1 tvg-name="文物宝库" group-title="其他频道",文物宝库
 http://119.251.35.206:4000/udp/239.253.93.180:6437
 #EXTINF:-1 tvg-name="文物宝库" group-title="其他频道",文物宝库
@@ -1330,6 +1342,8 @@ http://60.4.28.38:8077/rtp/239.253.93.62:6215
 #EXTINF:-1 tvg-name="无极电视" group-title="其他频道",无极电视
 rtp://239.253.92.138:6222
 #EXTINF:-1 tvg-name="武强电视" group-title="其他频道",武强电视
+http://60.4.28.38:8077/rtp/239.253.93.79:6245
+#EXTINF:-1 tvg-name="武强电视" group-title="其他频道",武强电视
 rtp://239.253.93.79:6245
 #EXTINF:-1 tvg-name="武强融媒综合" group-title="其他频道",武强融媒综合
 http://119.251.35.206:4000/udp/239.253.93.79:6245
@@ -1339,8 +1353,6 @@ rtp://239.253.93.169:6337
 http://119.251.35.206:4000/udp/239.253.93.169:6337
 #EXTINF:-1 tvg-name="吴桥综合" group-title="其他频道",吴桥综合
 http://60.4.28.38:8077/rtp/239.253.93.169:6337
-#EXTINF:-1 tvg-name="武术世界" group-title="其他频道",武术世界
-http://fn.122020.xyz:4000/udp/239.253.93.46:6434
 #EXTINF:-1 tvg-name="武术世界" group-title="其他频道",武术世界
 http://119.251.35.206:4000/udp/239.253.93.46:6434
 #EXTINF:-1 tvg-name="武术世界" group-title="其他频道",武术世界
@@ -1357,6 +1369,8 @@ http://119.251.35.206:4000/udp/239.253.92.185:6049
 rtp://239.253.93.104:6271
 #EXTINF:-1 tvg-name="兴隆综合" group-title="其他频道",兴隆综合
 http://119.251.35.206:4000/udp/239.253.93.104:6271
+#EXTINF:-1 tvg-name="兴隆综合" group-title="其他频道",兴隆综合
+http://60.4.28.38:8077/rtp/239.253.93.104:6271
 #EXTINF:-1 tvg-name="新乐电视" group-title="其他频道",新乐电视
 rtp://239.253.94.40:6638
 #EXTINF:-1 tvg-name="新乐综合" group-title="其他频道",新乐综合
@@ -1369,6 +1383,8 @@ rtp://239.253.93.103:6269
 http://119.251.35.206:4000/udp/239.253.93.182:6350
 #EXTINF:-1 tvg-name="徐水电视" group-title="其他频道",徐水电视
 rtp://239.253.93.182:6350
+#EXTINF:-1 tvg-name="徐水电视台" group-title="其他频道",徐水电视台
+http://60.4.28.38:8077/rtp/239.253.93.182:6350
 #EXTINF:-1 tvg-name="央广购物" group-title="其他频道",央广购物
 http://119.251.35.206:4000/udp/239.253.93.191:6369
 #EXTINF:-1 tvg-name="央广购物" group-title="其他频道",央广购物
@@ -1414,7 +1430,7 @@ http://119.251.35.206:4000/udp/239.253.92.142:6040
 #EXTINF:-1 tvg-name="元氏电视" group-title="其他频道",元氏电视
 rtp://239.253.92.142:6040
 #EXTINF:-1 tvg-name="羽毛球专区" group-title="其他频道",羽毛球专区
-http://119.251.35.206:4000/udp/239.253.93.202:6380
+http://60.4.28.38:8077/rtp/239.253.93.202:6380
 #EXTINF:-1 tvg-name="羽毛球专区" group-title="其他频道",羽毛球专区
 rtp://239.253.93.202:6380
 #EXTINF:-1 tvg-name="玉田电视" group-title="其他频道",玉田电视
@@ -1423,8 +1439,6 @@ rtp://239.253.92.118:6133
 http://119.251.35.206:4000/udp/239.253.92.118:6133
 #EXTINF:-1 tvg-name="赞皇电视" group-title="其他频道",赞皇电视
 http://119.251.35.206:4000/udp/239.253.92.12:6042
-#EXTINF:-1 tvg-name="赞皇电视" group-title="其他频道",赞皇电视
-http://60.4.28.38:8077/rtp/239.253.92.12:6042
 #EXTINF:-1 tvg-name="赞皇电视" group-title="其他频道",赞皇电视
 rtp://239.253.92.12:6042
 #EXTINF:-1 tvg-name="枣强电视" group-title="其他频道",枣强电视
@@ -1439,6 +1453,8 @@ http://119.251.35.206:4000/udp/239.253.92.102:6092
 http://119.251.35.206:4000/udp/239.253.93.140:6308
 #EXTINF:-1 tvg-name="赵县电视" group-title="其他频道",赵县电视
 rtp://239.253.93.140:6308
+#EXTINF:-1 tvg-name="赵县电视台" group-title="其他频道",赵县电视台
+http://60.4.28.38:8077/rtp/239.253.93.140:6308
 #EXTINF:-1 tvg-name="中国交通" group-title="其他频道",中国交通
 http://119.251.35.206:4000/udp/239.253.93.189:6357
 #EXTINF:-1 tvg-name="中国交通" group-title="其他频道",中国交通
@@ -1453,6 +1469,8 @@ rtp://239.253.94.54:6583
 http://119.251.35.206:4000/udp/239.253.92.27:6106
 #EXTINF:-1 tvg-name="中学生" group-title="其他频道",中学生
 rtp://239.253.92.27:6106
+#EXTINF:-1 tvg-name="涿鹿电视" group-title="其他频道",涿鹿电视
+http://60.4.28.38:8077/rtp/239.253.93.181:6349
 #EXTINF:-1 tvg-name="涿鹿电视" group-title="其他频道",涿鹿电视
 rtp://239.253.93.181:6349
 #EXTINF:-1 tvg-name="涿鹿综合" group-title="其他频道",涿鹿综合
