@@ -3,7 +3,6 @@
 # 这里的地址默认不做外网测速（公网连不通不代表你在自家网络里播不了），
 # 想验证请在自己网络上跑：--speed --speed-extra
 #
-# 河北移动 OTT（hbgslbserv.taipan.jda.bcs.ottcn.com）示例：只能移动宽带内访问
-
-#provider:移动
-CCTV1,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-1/1.m3u8?channel-id=ystenlive&Contentid=cctv-1&livemode=1
+# 当前为空：运营商 OTT 单播地址已按要求下线。需要时自己加回来，例如
+# #provider:移动
+# CCTV1,http://运营商OTT地址/030000001001/cctv-1/1.m3u8?channel-id=ystenlive&Contentid=cctv-1&livemode=1

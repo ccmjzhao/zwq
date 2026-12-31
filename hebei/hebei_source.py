@@ -308,6 +308,8 @@ def load_extra(path: str) -> list[tuple[str, str, str]]:
                 chunk = []
             provider = line.split(":", 1)[-1].split("：", 1)[-1].strip()
             continue
+        if line.startswith("#"):
+            continue  # 注释行（含被注释掉的示例）直接跳过
         chunk.append(raw)
     if chunk:
         chunks.append((provider, chunk))
