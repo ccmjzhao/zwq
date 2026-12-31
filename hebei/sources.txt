@@ -27,3 +27,14 @@ https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/telecom
 # 自己的 udpxy、rtp2httpd、msd_lite 台账直接加在这里
 # http://192.168.50.1:4022/status
 # http://你的内网地址/hebei.m3u
+
+# ============ 运营商 OTT / 内网单播模板（[ott:运营商]）============
+# 用法：base 里用 {id} 占位，下面写 "频道名 = id"，脚本自动拼出完整地址。
+# 优点：只维护 id 列表，地址前缀改了只改 base 一行。
+# 说明：这类地址只在对应运营商宽带内可访问，脚本默认不做外网测速、原样保留。
+# 想验证/删掉无效 id，在自己网络上跑：--speed --speed-extra
+#
+# [ott:移动]
+# base = http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/{id}/1.m3u8?channel-id=ystenlive&Contentid={id}&livemode=1
+# CCTV1 = cctv-1
+# CCTV2 = cctv-2

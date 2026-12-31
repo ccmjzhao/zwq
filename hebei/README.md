@@ -37,6 +37,8 @@ python3 hebei/hebei_source.py --sources hebei/sources.txt --out-dir .
 | `--workers` | 32 | 检测并发数 |
 | `--timeout` / `--probe-timeout` | 15 / 5 | 下载 / 检测超时 |
 | `--max-per-channel` | 4 | 同名频道最多保留几个备用地址 |
+| `--extra` | `hebei/extra.txt` | 本地补充源（OTT 单播、自建 udpxy 地址） |
+| `--speed-extra` | 关 | 对本地补充源也测速（默认跳过，内网地址公网测不了） |
 | `--sort` | `name` | `name`＝按频道名拼音序（默认）；`rank`＝河北卫视/河北各市/CCTV 台号置前 |
 | `--keep-private` | 关 | 保留指向他人局域网（192.168.x / 10.x / 172.16.x）的地址 |
 | `--speed` | 关 | 开启测速并按阈值过滤 |
@@ -91,6 +93,37 @@ https://example.com/hebei.m3u
 脚本自动识别 `#genre#` 分组、`#EXTINF` 条目、markdown 列表（`- 频道名,地址`）、全角逗号，
 并统一频道名（`中央13新闻`→`CCTV13`、`CCTV-1综合`→`CCTV1`，去掉「高清/标清/HD/频道」等后缀），
 同名频道跨运营商合并去重。
+
+## 运营商内网单播源（OTT / udpxy）
+
+公开仓库里的源基本只有“裸组播”，像河北移动 OTT 那种 `http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/.../1.m3u8` 的单播地址
+不会出现在别人清单里（只在运营商网内可访问，公网访问直接 503），所以需要自己登记。两种登记位置：
+
+**1. 手填 `hebei/extra.txt`（一行一个，适合少量/临时地址）**
+
+```
+#provider:移动
+CCTV1,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-1/1.m3u8?channel-id=ystenlive&Contentid=cctv-1&livemode=1
+CCTV2,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-2/1.m3u8?channel-id=ystenlive&Contentid=cctv-2&livemode=1
+```
+
+**2. 在 `sources.txt` 里开 `[ott:运营商]` 模板（适合成批频道，只维护 id）**
+
+```
+[ott:移动]
+base = http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/{id}/1.m3u8?channel-id=ystenlive&Contentid={id}&livemode=1
+CCTV1 = cctv-1
+CCTV2 = cctv-2
+```
+
+`base` 里的 `{id}` 会被下面每行的值替换，前缀换了只改 `base` 一行。
+
+这两处的地址**默认不做外网测速、原样进表**（公网连不上不代表你家网络里播不了）。
+要验证哪些 id 真能播、顺便剔掉无效的，在自己网络上跑：
+
+```bash
+python3 hebei/hebei_source.py --speed --speed-extra --out-dir .
+```
 
 ## 自动更新
 

@@ -70,6 +70,7 @@ GENRE_RE = re.compile(r"^#*\s*(?P<name>[^,，]+?)\s*[，,]\s*#genre#\s*$", re.I)
 LINE_RE = re.compile(r"^(?P<name>[^,，]+?)\s*[，,]\s*(?P<url>(?:https?|rtp|udp|igmp|rtsp)://\S+)$", re.I)
 EXTINF_RE = re.compile(r'^#EXTINF:.*?(?:tvg-name="(?P<tvg>[^"]*)")?.*?,(?P<name>.*)$', re.I)
 PROVIDER_RE = re.compile(r"^\[provider[:：]\s*(?P<name>[^\]]+)\]\s*$", re.I)
+OTT_RE = re.compile(r"^\[ott[:：]\s*(?P<name>[^\]]+)\]\s*$", re.I)
 PRIVATE_RE = re.compile(r"://(?:10\.|127\.|169\.254\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)")
 
 ORDER = ["央视频道", "卫视频道", "河北本地", "教育频道", "其他频道"]
@@ -240,14 +241,19 @@ def measure(url: str, sample_sec: float = 3.0, timeout: float = 6.0) -> tuple[fl
     return got * 8 / dur / 1e6, got / dur / 1024
 
 
-def load_source_list(path: str) -> list[tuple[str, str]]:
-    """读取源清单，返回 [(url, provider), ...]。
+def load_source_list(path: str) -> tuple[list[tuple[str, str]], list[tuple[str, str, str]]]:
+    """读取源清单，返回 ([(url, provider)], [(provider, 频道名, url)])。
 
-    支持用 [provider:移动] 这样的行给后面的源打运营商标签，
-    没打标签的源计入总表、不进任何运营商分表。
+    支持三种段落：
+      [provider:移动]  之后的每行是一个源文件 URL，打上运营商标签
+      [ott:移动]       运营商内网 OTT/单播模板段，用 base = ...{id}... 加 "频道名 = id"
+      # 注释           忽略
     """
     items: list[tuple[str, str]] = []
+    ott: list[tuple[str, str, str]] = []
     provider = ""
+    mode = "url"
+    base = ""
     with open(path, "r", encoding="utf-8") as fh:
         for raw in fh:
             line = raw.strip()
@@ -256,9 +262,61 @@ def load_source_list(path: str) -> list[tuple[str, str]]:
             m = PROVIDER_RE.match(line)
             if m:
                 provider = m.group("name").strip()
+                mode, base = "url", ""
+                continue
+            m = OTT_RE.match(line)
+            if m:
+                provider = m.group("name").strip()
+                mode, base = "ott", ""
+                continue
+            if mode == "ott":
+                if "=" not in line:
+                    continue
+                key, val = (s.strip() for s in line.split("=", 1))
+                if key in ("base", "BASE", "模板"):
+                    base = val
+                    continue
+                if not val:
+                    continue
+                url = val if val.startswith(("http://", "https://", "rtp://", "udp://",
+                                             "igmp://", "rtsp://")) else base.replace("{id}", val)
+                if url and "{id}" not in url:
+                    ott.append((provider, key, url))
                 continue
             items.append((line, provider))
-    return items
+    return items, ott
+
+
+def load_extra(path: str) -> list[tuple[str, str, str]]:
+    """读取本地补充源（内网单播/自建 udpxy），返回 [(provider, 频道名, url)]。
+
+    格式就是普通 IPTV 文本：`频道名,地址`，可用 `#provider:移动` 给后面的条目打运营商标签。
+    """
+    if not path or not os.path.exists(path):
+        return []
+    rows: list[tuple[str, str, str]] = []
+    with open(path, "r", encoding="utf-8") as fh:
+        text = fh.read()
+    provider = ""
+    chunk: list[str] = []
+    chunks: list[tuple[str, list[str]]] = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith("#provider"):
+            if chunk:
+                chunks.append((provider, chunk))
+                chunk = []
+            provider = line.split(":", 1)[-1].split("：", 1)[-1].strip()
+            continue
+        chunk.append(raw)
+    if chunk:
+        chunks.append((provider, chunk))
+    for prov, lines in chunks:
+        for _g, name, addr in parse_text("\n".join(lines)):
+            clean = normalize(name)
+            if clean:
+                rows.append((prov, clean, addr))
+    return rows
 
 
 def build_grouped(merged: dict, provider: str | None, max_per_channel: int,
@@ -326,14 +384,18 @@ def main() -> int:
     ap.add_argument("--max-per-channel", type=int, default=4, help="同名频道最多保留几个备用地址")
     ap.add_argument("--sort", choices=["name", "rank"], default="name",
                     help="排序方式：name=按频道名称拼音序（默认），rank=河北卫视/城市/CCTV 台号置前")
+    ap.add_argument("--extra", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra.txt"),
+                    help="本地补充源文件（运营商内网单播/自建 udpxy），格式：频道名,地址")
+    ap.add_argument("--speed-extra", action="store_true",
+                    help="对本地补充源也测速（默认跳过，内网地址公网测不了）")
     ap.add_argument("--keep-multicast", action="store_true", default=True,
                     help="保留 rtp/udp/igmp 原始组播地址（默认保留）")
     ap.add_argument("--keep-private", action="store_true",
                     help="保留指向他人局域网(192.168/10.x/172.16.x)的地址，默认剔除")
     args = ap.parse_args()
 
-    src_list = load_source_list(args.sources)
-    if not src_list:
+    src_list, ott_list = load_source_list(args.sources)
+    if not src_list and not ott_list:
         log(f"源清单为空：{args.sources}")
         return 1
     log(f"共 {len(src_list)} 个源，开始抓取……")
@@ -368,6 +430,23 @@ def main() -> int:
             if addr not in bucket:
                 bucket.append(addr)
 
+    # 本地补充源：OTT 模板展开 + extra.txt 手填（内网单播 / 自建 udpxy）
+    local_addrs: set[str] = set()
+    local_rows = list(ott_list) + load_extra(args.extra)
+    if local_rows:
+        log(f"本地补充源 {len(local_rows)} 条（OTT 模板 {len(ott_list)} 条）")
+    for prov, name, addr in local_rows:
+        clean = normalize(name)
+        if not clean:
+            continue
+        slot = merged.setdefault(clean, {"display": clean, "urls": {}, "source_group": "本地补充"})
+        bucket = slot["urls"].setdefault(prov, [])
+        if addr not in bucket:
+            bucket.append(addr)
+        local_addrs.add(addr)
+    if local_rows:
+        report["local_entries"] = len(local_rows)
+
     for slot in merged.values():
         for prov in slot["urls"]:
             report["providers"].setdefault(prov or "未标注", {"entries": 0, "channels": set()})["channels"].add(slot["display"])
@@ -382,7 +461,8 @@ def main() -> int:
         min_mbps = args.min_speed if args.speed_unit == "Mbps" else args.min_speed * 8
         all_addrs = list(dict.fromkeys(
             a for slot in merged.values() for lst in slot["urls"].values() for a in lst))
-        testable = [a for a in all_addrs if not is_multicast(a)]
+        testable = [a for a in all_addrs if not is_multicast(a)
+                    and (args.speed_extra or a not in local_addrs)]
         log(f"测速 {len(testable)} 个 http 地址（采样 {args.sample_sec:g}s / 并发 {args.workers} / "
             f"阈值 {min_mbps:g}Mbps ≈ {min_mbps * 125:g}KB/s）……")
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -391,6 +471,7 @@ def main() -> int:
                 speeds[addr] = {"mbps": round(mbps, 2), "kBs": round(kbs, 1)}
 
         kept_mc = 0
+        local_kept = 0
         for name in list(merged):
             slot = merged[name]
             for prov in list(slot["urls"]):
@@ -401,6 +482,10 @@ def main() -> int:
                             continue
                         kept_mc += 1
                         kept.append(addr)
+                        continue
+                    if addr in local_addrs and not args.speed_extra:
+                        kept.append(addr)  # 内网单播地址公网测不了，原样保留
+                        local_kept += 1
                         continue
                     if speeds.get(addr, {}).get("mbps", 0.0) >= min_mbps:
                         kept.append(addr)
@@ -415,8 +500,9 @@ def main() -> int:
         report["speed"] = {"threshold_mbps": min_mbps, "unit": args.speed_unit,
                            "tested": len(testable), "passed": passed,
                            "unreachable": sum(1 for v in speeds.values() if v["mbps"] <= 0),
-                           "kept_multicast": kept_mc}
-        log(f"  测速通过 {passed}/{len(testable)}，组播地址保留 {kept_mc} 条，剩余 {len(merged)} 个频道")
+                           "kept_multicast": kept_mc, "kept_local": local_kept}
+        log(f"  测速通过 {passed}/{len(testable)}，组播地址保留 {kept_mc} 条，"
+            f"本地补充源保留 {local_kept} 条，剩余 {len(merged)} 个频道")
 
     # 可选：可用性检测，把可用地址排到前面
     if args.verify:
