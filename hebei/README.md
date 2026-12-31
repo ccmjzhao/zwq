@@ -96,22 +96,22 @@ https://example.com/hebei.m3u
 
 ## 运营商内网单播源（OTT / udpxy）
 
-公开仓库里的源基本只有“裸组播”，像河北移动 OTT 那种 `http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/.../1.m3u8` 的单播地址
+公开仓库里的源基本只有“裸组播”，像运营商 OTT 平台 `http://xxx.ottcdn.com:6060/.../1.m3u8` 这类单播地址
 不会出现在别人清单里（只在运营商网内可访问，公网访问直接 503），所以需要自己登记。两种登记位置：
 
 **1. 手填 `hebei/extra.txt`（一行一个，适合少量/临时地址）**
 
 ```
 #provider:移动
-CCTV1,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-1/1.m3u8?channel-id=ystenlive&Contentid=cctv-1&livemode=1
-CCTV2,http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/cctv-2/1.m3u8?channel-id=ystenlive&Contentid=cctv-2&livemode=1
+CCTV1,http://你的OTT前缀/030000001001/cctv-1/1.m3u8?channel-id=ystenlive&Contentid=cctv-1&livemode=1
+CCTV2,http://你的OTT前缀/030000001001/cctv-2/1.m3u8?channel-id=ystenlive&Contentid=cctv-2&livemode=1
 ```
 
 **2. 在 `sources.txt` 里开 `[ott:运营商]` 模板（适合成批频道，只维护 id）**
 
 ```
 [ott:移动]
-base = http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/{id}/1.m3u8?channel-id=ystenlive&Contentid={id}&livemode=1
+base = http://你的OTT前缀/{id}/1.m3u8?channel-id=ystenlive&Contentid={id}&livemode=1
 CCTV1 = cctv-1
 CCTV2 = cctv-2
 ```

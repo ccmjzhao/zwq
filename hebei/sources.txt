@@ -35,6 +35,6 @@ https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/telecom
 # 想验证/删掉无效 id，在自己网络上跑：--speed --speed-extra
 #
 # [ott:移动]
-# base = http://hbgslbserv.taipan.jda.bcs.ottcn.com:6060/030000001001/{id}/1.m3u8?channel-id=ystenlive&Contentid={id}&livemode=1
+# base = http://运营商OTT前缀/{id}/1.m3u8?channel-id=ystenlive&Contentid={id}&livemode=1
 # CCTV1 = cctv-1
 # CCTV2 = cctv-2
