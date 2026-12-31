@@ -1,94 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
-rtp://239.255.2.60:8348
-#EXTINF:-1 tvg-name="保定生活" group-title="河北本地",保定生活
-rtp://239.255.2.61:8354
-#EXTINF:-1 tvg-name="保定新闻" group-title="河北本地",保定新闻
-rtp://239.255.2.59:8342
-#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
-rtp://239.255.2.57:8330
-#EXTINF:-1 tvg-name="沧州新闻" group-title="河北本地",沧州新闻
-rtp://239.255.2.56:8324
-#EXTINF:-1 tvg-name="沧州影视" group-title="河北本地",沧州影视
-rtp://239.255.2.58:8336
-#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
-rtp://239.255.2.39:8222
-#EXTINF:-1 tvg-name="承德县" group-title="河北本地",承德县
-rtp://239.255.3.172:9508
-#EXTINF:-1 tvg-name="承德综合" group-title="河北本地",承德综合
-rtp://239.255.2.38:8216
-#EXTINF:-1 tvg-name="定州" group-title="河北本地",定州
-rtp://239.255.2.173:9026
-#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
-rtp://239.255.2.69:8402
-#EXTINF:-1 tvg-name="邯郸科教" group-title="河北本地",邯郸科教
-rtp://239.255.2.70:8408
-#EXTINF:-1 tvg-name="邯郸综合" group-title="河北本地",邯郸综合
-rtp://239.255.2.68:8396
-#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
-rtp://239.255.2.21:8114
-#EXTINF:-1 tvg-name="河北公共" group-title="河北本地",河北公共
-rtp://239.255.2.24:8132
-#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
-rtp://239.255.2.20:8108
-#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
-rtp://239.255.2.25:8138
-#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
-rtp://239.255.2.23:8126
-#EXTINF:-1 tvg-name="河北影视" group-title="河北本地",河北影视
-rtp://239.255.2.22:8120
-#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
-rtp://239.255.3.52:9772
-#EXTINF:-1 tvg-name="衡水公共" group-title="河北本地",衡水公共
-rtp://239.255.2.64:8372
-#EXTINF:-1 tvg-name="衡水新闻" group-title="河北本地",衡水新闻
-rtp://239.255.2.62:8360
-#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
-rtp://239.255.2.26:8144
-#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
-rtp://239.255.2.54:8312
-#EXTINF:-1 tvg-name="廊坊综合" group-title="河北本地",廊坊综合
-rtp://239.255.2.53:8306
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-rtp://239.255.3.58:9516
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-rtp://239.255.3.127:9520
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-rtp://239.255.3.128:9524
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-rtp://239.255.3.133:9528
-#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
-rtp://239.255.2.45:8258
-#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
-rtp://239.255.2.46:8264
-#EXTINF:-1 tvg-name="秦皇岛3" group-title="河北本地",秦皇岛3
-rtp://239.255.2.47:8270
-#EXTINF:-1 tvg-name="三河" group-title="河北本地",三河
-rtp://239.255.3.28:9668
-#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
-rtp://239.255.2.36:8204
-#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
-rtp://239.255.2.35:8198
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
-rtp://239.255.2.33:8186
-#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
-rtp://239.255.2.34:8192
-#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
-rtp://239.255.2.51:8294
-#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
-rtp://239.255.2.50:8288
-#EXTINF:-1 tvg-name="唐山综合" group-title="河北本地",唐山综合
-rtp://239.255.2.48:8276
-#EXTINF:-1 tvg-name="邢台生活" group-title="河北本地",邢台生活
-rtp://239.255.2.67:8390
-#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
-rtp://239.255.2.65:8378
-#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
-rtp://239.255.2.41:8234
-#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
-rtp://239.255.2.42:8240
-#EXTINF:-1 tvg-name="涿州" group-title="河北本地",涿州
-rtp://239.255.2.166:8984
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 rtp://239.255.2.2:8000
 #EXTINF:-1 tvg-name="CCTV2" group-title="央视频道",CCTV2
@@ -243,6 +153,96 @@ rtp://239.255.5.76:8300
 rtp://239.255.2.80:8468
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
 rtp://239.255.2.72:8420
+#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
+rtp://239.255.2.60:8348
+#EXTINF:-1 tvg-name="保定生活" group-title="河北本地",保定生活
+rtp://239.255.2.61:8354
+#EXTINF:-1 tvg-name="保定新闻" group-title="河北本地",保定新闻
+rtp://239.255.2.59:8342
+#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
+rtp://239.255.2.57:8330
+#EXTINF:-1 tvg-name="沧州新闻" group-title="河北本地",沧州新闻
+rtp://239.255.2.56:8324
+#EXTINF:-1 tvg-name="沧州影视" group-title="河北本地",沧州影视
+rtp://239.255.2.58:8336
+#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
+rtp://239.255.2.39:8222
+#EXTINF:-1 tvg-name="承德县" group-title="河北本地",承德县
+rtp://239.255.3.172:9508
+#EXTINF:-1 tvg-name="承德综合" group-title="河北本地",承德综合
+rtp://239.255.2.38:8216
+#EXTINF:-1 tvg-name="定州" group-title="河北本地",定州
+rtp://239.255.2.173:9026
+#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
+rtp://239.255.2.69:8402
+#EXTINF:-1 tvg-name="邯郸科教" group-title="河北本地",邯郸科教
+rtp://239.255.2.70:8408
+#EXTINF:-1 tvg-name="邯郸综合" group-title="河北本地",邯郸综合
+rtp://239.255.2.68:8396
+#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
+rtp://239.255.2.21:8114
+#EXTINF:-1 tvg-name="河北公共" group-title="河北本地",河北公共
+rtp://239.255.2.24:8132
+#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
+rtp://239.255.2.20:8108
+#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
+rtp://239.255.2.25:8138
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
+rtp://239.255.2.23:8126
+#EXTINF:-1 tvg-name="河北影视" group-title="河北本地",河北影视
+rtp://239.255.2.22:8120
+#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
+rtp://239.255.3.52:9772
+#EXTINF:-1 tvg-name="衡水公共" group-title="河北本地",衡水公共
+rtp://239.255.2.64:8372
+#EXTINF:-1 tvg-name="衡水新闻" group-title="河北本地",衡水新闻
+rtp://239.255.2.62:8360
+#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
+rtp://239.255.2.26:8144
+#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
+rtp://239.255.2.54:8312
+#EXTINF:-1 tvg-name="廊坊综合" group-title="河北本地",廊坊综合
+rtp://239.255.2.53:8306
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+rtp://239.255.3.58:9516
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+rtp://239.255.3.127:9520
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+rtp://239.255.3.128:9524
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+rtp://239.255.3.133:9528
+#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
+rtp://239.255.2.45:8258
+#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
+rtp://239.255.2.46:8264
+#EXTINF:-1 tvg-name="秦皇岛3" group-title="河北本地",秦皇岛3
+rtp://239.255.2.47:8270
+#EXTINF:-1 tvg-name="三河" group-title="河北本地",三河
+rtp://239.255.3.28:9668
+#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
+rtp://239.255.2.36:8204
+#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
+rtp://239.255.2.35:8198
+#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
+rtp://239.255.2.33:8186
+#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
+rtp://239.255.2.34:8192
+#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
+rtp://239.255.2.51:8294
+#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
+rtp://239.255.2.50:8288
+#EXTINF:-1 tvg-name="唐山综合" group-title="河北本地",唐山综合
+rtp://239.255.2.48:8276
+#EXTINF:-1 tvg-name="邢台生活" group-title="河北本地",邢台生活
+rtp://239.255.2.67:8390
+#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
+rtp://239.255.2.65:8378
+#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
+rtp://239.255.2.41:8234
+#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
+rtp://239.255.2.42:8240
+#EXTINF:-1 tvg-name="涿州" group-title="河北本地",涿州
+rtp://239.255.2.166:8984
 #EXTINF:-1 tvg-name="CETV1" group-title="教育频道",CETV1
 rtp://239.255.5.60:8236
 #EXTINF:-1 tvg-name="CETV2" group-title="教育频道",CETV2

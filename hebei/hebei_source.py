@@ -72,7 +72,7 @@ EXTINF_RE = re.compile(r'^#EXTINF:.*?(?:tvg-name="(?P<tvg>[^"]*)")?.*?,(?P<name>
 PROVIDER_RE = re.compile(r"^\[provider[:：]\s*(?P<name>[^\]]+)\]\s*$", re.I)
 PRIVATE_RE = re.compile(r"://(?:10\.|127\.|169\.254\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)")
 
-ORDER = ["河北本地", "央视频道", "卫视频道", "教育频道", "其他频道"]
+ORDER = ["央视频道", "卫视频道", "河北本地", "教育频道", "其他频道"]
 
 
 def log(msg: str) -> None:

@@ -1,530 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
-http://fn.122020.xyz:4000/udp/239.253.93.4:6157
-#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
-http://119.251.35.206:4000/udp/239.253.93.4:6157
-#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
-http://60.4.28.38:8077/rtp/239.253.93.4:6157
-#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
-http://121.29.141.231:4022/rtp/239.253.93.4:6157
-#EXTINF:-1 tvg-name="保定生活" group-title="河北本地",保定生活
-rtp://239.255.2.61:8354
-#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
-http://fn.122020.xyz:4000/udp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
-http://119.251.35.206:4000/udp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
-http://60.4.28.38:8077/rtp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
-http://121.29.141.231:4022/rtp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定新闻" group-title="河北本地",保定新闻
-rtp://239.255.2.59:8342
-#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
-http://fn.122020.xyz:4000/udp/239.253.93.2:6153
-#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
-http://119.251.35.206:4000/udp/239.253.93.2:6153
-#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
-http://60.4.28.38:8077/rtp/239.253.93.2:6153
-#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
-http://121.29.141.231:4022/rtp/239.253.93.2:6153
-#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
-http://fn.122020.xyz:4000/udp/239.253.92.122:6016
-#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
-http://119.251.35.206:4000/udp/239.253.92.122:6016
-#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
-http://60.4.28.38:8077/rtp/239.253.92.122:6016
-#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
-http://121.29.141.231:4022/rtp/239.253.92.122:6016
-#EXTINF:-1 tvg-name="沧州新闻" group-title="河北本地",沧州新闻
-rtp://239.255.2.56:8324
-#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
-http://fn.122020.xyz:4000/udp/239.253.92.121:6015
-#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
-http://119.251.35.206:4000/udp/239.253.92.121:6015
-#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.121:6015
-#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
-http://121.29.141.231:4022/rtp/239.253.92.121:6015
-#EXTINF:-1 tvg-name="沧州影视" group-title="河北本地",沧州影视
-rtp://239.255.2.58:8336
-#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
-http://fn.122020.xyz:4000/udp/239.253.92.123:6017
-#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
-http://119.251.35.206:4000/udp/239.253.92.123:6017
-#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
-http://60.4.28.38:8077/rtp/239.253.92.123:6017
-#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
-http://121.29.141.231:4022/rtp/239.253.92.123:6017
-#EXTINF:-1 tvg-name="承德电视" group-title="河北本地",承德电视
-igmp://239.254.200.24:5297
-#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
-rtp://239.255.2.39:8222
-#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
-rtp://239.253.92.223:8113
-#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
-rtp://239.254.200.33:6000
-#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
-http://fn.122020.xyz:4000/udp/239.253.92.223:8113
-#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
-http://119.251.35.206:4000/udp/239.253.92.223:8113
-#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
-http://60.4.28.38:8077/rtp/239.253.92.223:8113
-#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
-http://121.29.141.231:4022/rtp/239.253.92.223:8113
-#EXTINF:-1 tvg-name="承德县" group-title="河北本地",承德县
-rtp://239.255.3.172:9508
-#EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
-http://fn.122020.xyz:4000/udp/239.253.94.28:6627
-#EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
-http://119.251.35.206:4000/udp/239.253.94.28:6627
-#EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
-rtp://239.253.94.28:6627
-#EXTINF:-1 tvg-name="承德县电视台" group-title="河北本地",承德县电视台
-http://60.4.28.38:8077/rtp/239.253.94.28:6627
-#EXTINF:-1 tvg-name="承德县电视台" group-title="河北本地",承德县电视台
-http://121.29.141.231:4022/rtp/239.253.94.28:6627
-#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
-http://fn.122020.xyz:4000/udp/239.253.92.222:8112
-#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
-http://119.251.35.206:4000/udp/239.253.92.222:8112
-#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.222:8112
-#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
-http://121.29.141.231:4022/rtp/239.253.92.222:8112
-#EXTINF:-1 tvg-name="承德综合" group-title="河北本地",承德综合
-rtp://239.255.2.38:8216
-#EXTINF:-1 tvg-name="定州" group-title="河北本地",定州
-rtp://239.255.2.173:9026
-#EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
-rtp://239.253.93.95:6260
-#EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
-rtp://239.254.201.74:6251
-#EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
-igmp://239.254.201.74:6251
-#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
-http://fn.122020.xyz:4000/udp/239.253.93.95:6260
-#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
-http://119.251.35.206:4000/udp/239.253.93.95:6260
-#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
-http://60.4.28.38:8077/rtp/239.253.93.95:6260
-#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
-http://121.29.141.231:4022/rtp/239.253.93.95:6260
-#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
-http://fn.122020.xyz:4000/udp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
-http://119.251.35.206:4000/udp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
-http://60.4.28.38:8077/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
-http://121.29.141.231:4022/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸科教" group-title="河北本地",邯郸科教
-rtp://239.255.2.70:8408
-#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
-http://fn.122020.xyz:4000/udp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
-http://119.251.35.206:4000/udp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
-http://60.4.28.38:8077/rtp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
-http://121.29.141.231:4022/rtp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
-http://fn.122020.xyz:4000/udp/239.253.93.11:6164
-#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
-http://119.251.35.206:4000/udp/239.253.93.11:6164
-#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
-http://60.4.28.38:8077/rtp/239.253.93.11:6164
-#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
-http://121.29.141.231:4022/rtp/239.253.93.11:6164
-#EXTINF:-1 tvg-name="邯郸综合" group-title="河北本地",邯郸综合
-rtp://239.255.2.68:8396
-#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
-http://fn.122020.xyz:4000/udp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
-http://119.251.35.206:4000/udp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
-http://60.4.28.38:8077/rtp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
-http://121.29.141.231:4022/rtp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北公共" group-title="河北本地",河北公共
-rtp://239.255.2.24:8132
-#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
-http://fn.122020.xyz:4000/udp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
-http://119.251.35.206:4000/udp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
-http://60.4.28.38:8077/rtp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
-http://121.29.141.231:4022/rtp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北农民" group-title="河北本地",河北农民
-http://fn.122020.xyz:4000/udp/239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北农民" group-title="河北本地",河北农民
-http://119.251.35.206:4000/udp/239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北三佳购物" group-title="河北本地",河北三佳购物
-http://fn.122020.xyz:4000/udp/239.253.92.24:8130
-#EXTINF:-1 tvg-name="河北三佳购物" group-title="河北本地",河北三佳购物
-http://119.251.35.206:4000/udp/239.253.92.24:8130
-#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
-http://60.4.28.38:8077/rtp/239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
-http://121.29.141.231:4022/rtp/239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
-rtp://239.255.2.25:8138
-#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
-rtp://239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
-http://fn.122020.xyz:4000/udp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
-http://119.251.35.206:4000/udp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
-http://60.4.28.38:8077/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
-http://121.29.141.231:4022/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北文旅" group-title="河北本地",河北文旅
-rtp://239.253.94.1:6600
-#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
-http://fn.122020.xyz:4000/udp/239.253.92.175:6005
-#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
-http://119.251.35.206:4000/udp/239.253.92.175:6005
-#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
-http://60.4.28.38:8077/rtp/239.253.92.175:6005
-#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
-http://121.29.141.231:4022/rtp/239.253.92.175:6005
-#EXTINF:-1 tvg-name="河北文旅·公共" group-title="河北本地",河北文旅·公共
-igmp://239.254.200.22:6000
-#EXTINF:-1 tvg-name="河北文旅慢直播" group-title="河北本地",河北文旅慢直播
-http://fn.122020.xyz:4000/udp/239.253.94.1:6600
-#EXTINF:-1 tvg-name="河北文旅慢直播" group-title="河北本地",河北文旅慢直播
-http://119.251.35.206:4000/udp/239.253.94.1:6600
-#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
-rtp://239.253.92.173:6003
-#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
-rtp://239.253.92.175:6005
-#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
-rtp://239.254.200.20:6000
-#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
-rtp://239.254.200.22:6000
-#EXTINF:-1 tvg-name="河北影视" group-title="河北本地",河北影视
-rtp://239.255.2.22:8120
-#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
-http://fn.122020.xyz:4000/udp/239.253.92.173:6003
-#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
-http://119.251.35.206:4000/udp/239.253.92.173:6003
-#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
-http://60.4.28.38:8077/rtp/239.253.92.173:6003
-#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
-http://121.29.141.231:4022/rtp/239.253.92.173:6003
-#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
-http://fn.122020.xyz:4000/udp/239.253.93.170:6338
-#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
-http://119.251.35.206:4000/udp/239.253.93.170:6338
-#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
-rtp://239.255.3.52:9772
-#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
-rtp://239.253.93.170:6338
-#EXTINF:-1 tvg-name="衡水公共" group-title="河北本地",衡水公共
-rtp://239.255.2.64:8372
-#EXTINF:-1 tvg-name="衡水公共" group-title="河北本地",衡水公共
-rtp://239.254.200.149:6000
-#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
-http://fn.122020.xyz:4000/udp/239.253.93.7:6160
-#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
-http://119.251.35.206:4000/udp/239.253.93.7:6160
-#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
-http://60.4.28.38:8077/rtp/239.253.93.7:6160
-#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
-http://121.29.141.231:4022/rtp/239.253.93.7:6160
-#EXTINF:-1 tvg-name="衡水新闻" group-title="河北本地",衡水新闻
-rtp://239.255.2.62:8360
-#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
-http://fn.122020.xyz:4000/udp/239.253.93.3:6154
-#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
-http://119.251.35.206:4000/udp/239.253.93.3:6154
-#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
-http://60.4.28.38:8077/rtp/239.253.93.3:6154
-#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
-http://121.29.141.231:4022/rtp/239.253.93.3:6154
-#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
-http://fn.122020.xyz:4000/udp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
-http://119.251.35.206:4000/udp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
-http://60.4.28.38:8077/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
-http://121.29.141.231:4022/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
-rtp://239.255.2.54:8312
-#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
-rtp://239.253.92.166:6037
-#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
-rtp://239.254.200.184:6000
-#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
-igmp://239.254.200.184:6000
-#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
-http://fn.122020.xyz:4000/udp/239.253.92.166:6037
-#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
-http://119.251.35.206:4000/udp/239.253.92.166:6037
-#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
-http://60.4.28.38:8077/rtp/239.253.92.166:6037
-#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
-http://121.29.141.231:4022/rtp/239.253.92.166:6037
-#EXTINF:-1 tvg-name="廊坊新闻" group-title="河北本地",廊坊新闻
-rtp://239.253.92.164:6036
-#EXTINF:-1 tvg-name="廊坊新闻" group-title="河北本地",廊坊新闻
-rtp://239.254.200.183:6000
-#EXTINF:-1 tvg-name="廊坊新闻" group-title="河北本地",廊坊新闻
-igmp://239.254.200.183:6000
-#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
-http://fn.122020.xyz:4000/udp/239.253.92.164:6036
-#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
-http://119.251.35.206:4000/udp/239.253.92.164:6036
-#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.164:6036
-#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
-http://121.29.141.231:4022/rtp/239.253.92.164:6036
-#EXTINF:-1 tvg-name="廊坊综合" group-title="河北本地",廊坊综合
-rtp://239.255.2.53:8306
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-http://fn.122020.xyz:4000/udp/239.253.94.2:6601
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-http://fn.122020.xyz:4000/udp/239.253.94.3:6602
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-http://fn.122020.xyz:4000/udp/239.253.94.4:6603
-#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
-http://fn.122020.xyz:4000/udp/239.253.94.5:6604
-#EXTINF:-1 tvg-name="美丽河北01" group-title="河北本地",美丽河北01
-rtp://239.253.94.2:6601
-#EXTINF:-1 tvg-name="美丽河北02" group-title="河北本地",美丽河北02
-rtp://239.253.94.3:6602
-#EXTINF:-1 tvg-name="美丽河北03" group-title="河北本地",美丽河北03
-rtp://239.253.94.4:6603
-#EXTINF:-1 tvg-name="美丽河北04" group-title="河北本地",美丽河北04
-rtp://239.253.94.5:6604
-#EXTINF:-1 tvg-name="美丽河北05" group-title="河北本地",美丽河北05
-rtp://239.253.94.6:6605
-#EXTINF:-1 tvg-name="美丽河北06" group-title="河北本地",美丽河北06
-rtp://239.253.94.7:6606
-#EXTINF:-1 tvg-name="美丽河北07" group-title="河北本地",美丽河北07
-rtp://239.253.94.8:6607
-#EXTINF:-1 tvg-name="美丽河北08" group-title="河北本地",美丽河北08
-rtp://239.253.94.9:6608
-#EXTINF:-1 tvg-name="美丽河北09" group-title="河北本地",美丽河北09
-rtp://239.253.94.10:6609
-#EXTINF:-1 tvg-name="美丽河北10" group-title="河北本地",美丽河北10
-rtp://239.253.94.11:6610
-#EXTINF:-1 tvg-name="美丽河北11" group-title="河北本地",美丽河北11
-rtp://239.253.94.12:6611
-#EXTINF:-1 tvg-name="美丽河北12" group-title="河北本地",美丽河北12
-rtp://239.253.94.13:6612
-#EXTINF:-1 tvg-name="美丽河北13" group-title="河北本地",美丽河北13
-rtp://239.253.94.14:6613
-#EXTINF:-1 tvg-name="美丽河北14" group-title="河北本地",美丽河北14
-rtp://239.253.94.15:6614
-#EXTINF:-1 tvg-name="美丽河北15" group-title="河北本地",美丽河北15
-rtp://239.253.94.16:6615
-#EXTINF:-1 tvg-name="美丽河北16" group-title="河北本地",美丽河北16
-rtp://239.253.94.17:6616
-#EXTINF:-1 tvg-name="美丽河北17" group-title="河北本地",美丽河北17
-rtp://239.253.94.18:6617
-#EXTINF:-1 tvg-name="美丽河北18" group-title="河北本地",美丽河北18
-rtp://239.253.94.19:6618
-#EXTINF:-1 tvg-name="美丽河北19" group-title="河北本地",美丽河北19
-rtp://239.253.94.20:6619
-#EXTINF:-1 tvg-name="美丽河北20" group-title="河北本地",美丽河北20
-rtp://239.253.94.21:6620
-#EXTINF:-1 tvg-name="美丽河北21" group-title="河北本地",美丽河北21
-rtp://239.253.94.22:6621
-#EXTINF:-1 tvg-name="美丽河北22" group-title="河北本地",美丽河北22
-rtp://239.253.94.23:6622
-#EXTINF:-1 tvg-name="美丽河北23" group-title="河北本地",美丽河北23
-rtp://239.253.94.24:6623
-#EXTINF:-1 tvg-name="美丽河北24" group-title="河北本地",美丽河北24
-rtp://239.253.94.25:6624
-#EXTINF:-1 tvg-name="美丽河北25" group-title="河北本地",美丽河北25
-rtp://239.253.94.26:6625
-#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
-http://fn.122020.xyz:4000/udp/239.253.92.52:6021
-#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
-http://119.251.35.206:4000/udp/239.253.92.52:6021
-#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
-rtp://239.255.2.45:8258
-#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
-http://fn.122020.xyz:4000/udp/239.253.92.53:6022
-#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
-http://119.251.35.206:4000/udp/239.253.92.53:6022
-#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
-rtp://239.255.2.46:8264
-#EXTINF:-1 tvg-name="秦皇岛3" group-title="河北本地",秦皇岛3
-rtp://239.255.2.47:8270
-#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
-http://60.4.28.38:8077/rtp/239.253.92.53:6022
-#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
-http://121.29.141.231:4022/rtp/239.253.92.53:6022
-#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
-rtp://239.253.92.53:6022
-#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
-rtp://239.254.200.40:6000
-#EXTINF:-1 tvg-name="秦皇岛民生" group-title="河北本地",秦皇岛民生
-igmp://239.254.200.40:6000
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.52:6021
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
-http://121.29.141.231:4022/rtp/239.253.92.52:6021
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
-rtp://239.253.92.52:6021
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
-rtp://239.253.92.54:6023
-#EXTINF:-1 tvg-name="秦皇岛影视" group-title="河北本地",秦皇岛影视
-rtp://239.254.200.41:6000
-#EXTINF:-1 tvg-name="秦皇岛影视" group-title="河北本地",秦皇岛影视
-igmp://239.254.200.41:6000
-#EXTINF:-1 tvg-name="三河" group-title="河北本地",三河
-rtp://239.255.3.28:9668
-#EXTINF:-1 tvg-name="三河电视" group-title="河北本地",三河电视
-rtp://239.253.93.143:6311
-#EXTINF:-1 tvg-name="三河电视" group-title="河北本地",三河电视
-rtp://239.254.201.113:5315
-#EXTINF:-1 tvg-name="三河电视" group-title="河北本地",三河电视
-igmp://239.254.201.113:5315
-#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
-http://fn.122020.xyz:4000/udp/239.253.93.143:6311
-#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
-http://119.251.35.206:4000/udp/239.253.93.143:6311
-#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
-http://60.4.28.38:8077/rtp/239.253.93.143:6311
-#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
-http://121.29.141.231:4022/rtp/239.253.93.143:6311
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
-http://fn.122020.xyz:4000/udp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
-http://119.251.35.206:4000/udp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
-http://60.4.28.38:8077/rtp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
-http://121.29.141.231:4022/rtp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
-rtp://239.255.2.36:8204
-#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
-rtp://239.254.200.31:6000
-#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
-igmp://239.254.200.31:6000
-#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
-rtp://239.255.2.35:8198
-#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
-rtp://239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
-rtp://239.254.200.30:6000
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
-http://fn.122020.xyz:4000/udp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
-http://119.251.35.206:4000/udp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
-http://60.4.28.38:8077/rtp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
-http://121.29.141.231:4022/rtp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
-http://fn.122020.xyz:4000/udp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
-http://119.251.35.206:4000/udp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
-http://121.29.141.231:4022/rtp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
-rtp://239.255.2.34:8192
-#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
-rtp://239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
-rtp://239.254.200.29:6000
-#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
-http://fn.122020.xyz:4000/udp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
-http://119.251.35.206:4000/udp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
-http://60.4.28.38:8077/rtp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
-http://121.29.141.231:4022/rtp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
-http://fn.122020.xyz:4000/udp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
-http://119.251.35.206:4000/udp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
-http://60.4.28.38:8077/rtp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
-http://121.29.141.231:4022/rtp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
-http://fn.122020.xyz:4000/udp/239.253.92.245:6089
-#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
-http://119.251.35.206:4000/udp/239.253.92.245:6089
-#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
-http://60.4.28.38:8077/rtp/239.253.92.245:6089
-#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
-http://121.29.141.231:4022/rtp/239.253.92.245:6089
-#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
-http://fn.122020.xyz:4000/udp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
-http://119.251.35.206:4000/udp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
-http://60.4.28.38:8077/rtp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
-http://121.29.141.231:4022/rtp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="唐山综合" group-title="河北本地",唐山综合
-rtp://239.255.2.48:8276
-#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
-http://fn.122020.xyz:4000/udp/239.253.93.10:6163
-#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
-http://119.251.35.206:4000/udp/239.253.93.10:6163
-#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
-http://60.4.28.38:8077/rtp/239.253.93.10:6163
-#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
-http://121.29.141.231:4022/rtp/239.253.93.10:6163
-#EXTINF:-1 tvg-name="邢台生活" group-title="河北本地",邢台生活
-rtp://239.255.2.67:8390
-#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
-http://fn.122020.xyz:4000/udp/239.253.93.8:6161
-#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
-http://119.251.35.206:4000/udp/239.253.93.8:6161
-#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
-http://60.4.28.38:8077/rtp/239.253.93.8:6161
-#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
-http://121.29.141.231:4022/rtp/239.253.93.8:6161
-#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
-http://fn.122020.xyz:4000/udp/239.253.92.225:8115
-#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
-http://119.251.35.206:4000/udp/239.253.92.225:8115
-#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
-rtp://239.255.2.41:8234
-#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
-http://fn.122020.xyz:4000/udp/239.253.92.226:8116
-#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
-http://119.251.35.206:4000/udp/239.253.92.226:8116
-#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
-rtp://239.255.2.42:8240
-#EXTINF:-1 tvg-name="张家口公共" group-title="河北本地",张家口公共
-rtp://239.253.92.226:8116
-#EXTINF:-1 tvg-name="张家口公共" group-title="河北本地",张家口公共
-rtp://239.254.200.36:6000
-#EXTINF:-1 tvg-name="张家口公共" group-title="河北本地",张家口公共
-igmp://239.254.200.36:6000
-#EXTINF:-1 tvg-name="张家口新闻综合" group-title="河北本地",张家口新闻综合
-rtp://239.253.92.225:8115
-#EXTINF:-1 tvg-name="张家口新闻综合" group-title="河北本地",张家口新闻综合
-rtp://239.254.200.35:6000
-#EXTINF:-1 tvg-name="张家口新闻综合" group-title="河北本地",张家口新闻综合
-igmp://239.254.200.35:6000
-#EXTINF:-1 tvg-name="涿州" group-title="河北本地",涿州
-rtp://239.255.2.166:8984
-#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
-http://fn.122020.xyz:4000/udp/239.253.93.27:6180
-#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
-http://119.251.35.206:4000/udp/239.253.93.27:6180
-#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
-rtp://239.253.93.27:6180
-#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
-rtp://239.254.201.17:5261
-#EXTINF:-1 tvg-name="涿州电视台" group-title="河北本地",涿州电视台
-http://60.4.28.38:8077/rtp/239.253.93.27:6180
-#EXTINF:-1 tvg-name="涿州电视台" group-title="河北本地",涿州电视台
-http://121.29.141.231:4022/rtp/239.253.93.27:6180
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
 http://fn.122020.xyz:4000/udp/239.253.92.83:8012
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道",CCTV1
@@ -1243,6 +717,532 @@ http://119.251.35.206:4000/udp/239.253.93.41:6645
 rtp://239.253.93.41:6645
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="卫视频道",浙江卫视4K
 rtp://239.254.200.237:3004
+#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
+http://fn.122020.xyz:4000/udp/239.253.93.4:6157
+#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
+http://119.251.35.206:4000/udp/239.253.93.4:6157
+#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
+http://60.4.28.38:8077/rtp/239.253.93.4:6157
+#EXTINF:-1 tvg-name="保定公共" group-title="河北本地",保定公共
+http://121.29.141.231:4022/rtp/239.253.93.4:6157
+#EXTINF:-1 tvg-name="保定生活" group-title="河北本地",保定生活
+rtp://239.255.2.61:8354
+#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
+http://fn.122020.xyz:4000/udp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
+http://119.251.35.206:4000/udp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
+http://60.4.28.38:8077/rtp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定生活健康" group-title="河北本地",保定生活健康
+http://121.29.141.231:4022/rtp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定新闻" group-title="河北本地",保定新闻
+rtp://239.255.2.59:8342
+#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
+http://fn.122020.xyz:4000/udp/239.253.93.2:6153
+#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
+http://119.251.35.206:4000/udp/239.253.93.2:6153
+#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
+http://60.4.28.38:8077/rtp/239.253.93.2:6153
+#EXTINF:-1 tvg-name="保定新闻综合" group-title="河北本地",保定新闻综合
+http://121.29.141.231:4022/rtp/239.253.93.2:6153
+#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
+http://fn.122020.xyz:4000/udp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
+http://119.251.35.206:4000/udp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
+http://60.4.28.38:8077/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州公共" group-title="河北本地",沧州公共
+http://121.29.141.231:4022/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州新闻" group-title="河北本地",沧州新闻
+rtp://239.255.2.56:8324
+#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
+http://fn.122020.xyz:4000/udp/239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
+http://119.251.35.206:4000/udp/239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州新闻综合" group-title="河北本地",沧州新闻综合
+http://121.29.141.231:4022/rtp/239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州影视" group-title="河北本地",沧州影视
+rtp://239.255.2.58:8336
+#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
+http://fn.122020.xyz:4000/udp/239.253.92.123:6017
+#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
+http://119.251.35.206:4000/udp/239.253.92.123:6017
+#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
+http://60.4.28.38:8077/rtp/239.253.92.123:6017
+#EXTINF:-1 tvg-name="沧州影视娱乐" group-title="河北本地",沧州影视娱乐
+http://121.29.141.231:4022/rtp/239.253.92.123:6017
+#EXTINF:-1 tvg-name="承德电视" group-title="河北本地",承德电视
+igmp://239.254.200.24:5297
+#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
+rtp://239.255.2.39:8222
+#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
+rtp://239.253.92.223:8113
+#EXTINF:-1 tvg-name="承德公共" group-title="河北本地",承德公共
+rtp://239.254.200.33:6000
+#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
+http://fn.122020.xyz:4000/udp/239.253.92.223:8113
+#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
+http://119.251.35.206:4000/udp/239.253.92.223:8113
+#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
+http://60.4.28.38:8077/rtp/239.253.92.223:8113
+#EXTINF:-1 tvg-name="承德旅游文化" group-title="河北本地",承德旅游文化
+http://121.29.141.231:4022/rtp/239.253.92.223:8113
+#EXTINF:-1 tvg-name="承德县" group-title="河北本地",承德县
+rtp://239.255.3.172:9508
+#EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
+http://fn.122020.xyz:4000/udp/239.253.94.28:6627
+#EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
+http://119.251.35.206:4000/udp/239.253.94.28:6627
+#EXTINF:-1 tvg-name="承德县电视" group-title="河北本地",承德县电视
+rtp://239.253.94.28:6627
+#EXTINF:-1 tvg-name="承德县电视台" group-title="河北本地",承德县电视台
+http://60.4.28.38:8077/rtp/239.253.94.28:6627
+#EXTINF:-1 tvg-name="承德县电视台" group-title="河北本地",承德县电视台
+http://121.29.141.231:4022/rtp/239.253.94.28:6627
+#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
+http://fn.122020.xyz:4000/udp/239.253.92.222:8112
+#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
+http://119.251.35.206:4000/udp/239.253.92.222:8112
+#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.222:8112
+#EXTINF:-1 tvg-name="承德新闻综合" group-title="河北本地",承德新闻综合
+http://121.29.141.231:4022/rtp/239.253.92.222:8112
+#EXTINF:-1 tvg-name="承德综合" group-title="河北本地",承德综合
+rtp://239.255.2.38:8216
+#EXTINF:-1 tvg-name="定州" group-title="河北本地",定州
+rtp://239.255.2.173:9026
+#EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
+rtp://239.253.93.95:6260
+#EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
+rtp://239.254.201.74:6251
+#EXTINF:-1 tvg-name="定州电视" group-title="河北本地",定州电视
+igmp://239.254.201.74:6251
+#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
+http://fn.122020.xyz:4000/udp/239.253.93.95:6260
+#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
+http://119.251.35.206:4000/udp/239.253.93.95:6260
+#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
+http://60.4.28.38:8077/rtp/239.253.93.95:6260
+#EXTINF:-1 tvg-name="定州新闻综合" group-title="河北本地",定州新闻综合
+http://121.29.141.231:4022/rtp/239.253.93.95:6260
+#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
+http://fn.122020.xyz:4000/udp/239.253.93.12:6165
+#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
+http://119.251.35.206:4000/udp/239.253.93.12:6165
+#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
+http://60.4.28.38:8077/rtp/239.253.93.12:6165
+#EXTINF:-1 tvg-name="邯郸公共" group-title="河北本地",邯郸公共
+http://121.29.141.231:4022/rtp/239.253.93.12:6165
+#EXTINF:-1 tvg-name="邯郸科教" group-title="河北本地",邯郸科教
+rtp://239.255.2.70:8408
+#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
+http://fn.122020.xyz:4000/udp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
+http://119.251.35.206:4000/udp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
+http://60.4.28.38:8077/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" group-title="河北本地",邯郸科技教育
+http://121.29.141.231:4022/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
+http://fn.122020.xyz:4000/udp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
+http://119.251.35.206:4000/udp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
+http://60.4.28.38:8077/rtp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸新闻综合" group-title="河北本地",邯郸新闻综合
+http://121.29.141.231:4022/rtp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸综合" group-title="河北本地",邯郸综合
+rtp://239.255.2.68:8396
+#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
+http://fn.122020.xyz:4000/udp/239.253.92.172:6002
+#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
+http://119.251.35.206:4000/udp/239.253.92.172:6002
+#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
+http://60.4.28.38:8077/rtp/239.253.92.172:6002
+#EXTINF:-1 tvg-name="河北都市" group-title="河北本地",河北都市
+http://121.29.141.231:4022/rtp/239.253.92.172:6002
+#EXTINF:-1 tvg-name="河北公共" group-title="河北本地",河北公共
+rtp://239.255.2.24:8132
+#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
+http://fn.122020.xyz:4000/udp/239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
+http://119.251.35.206:4000/udp/239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
+http://60.4.28.38:8077/rtp/239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北经济生活" group-title="河北本地",河北经济生活
+http://121.29.141.231:4022/rtp/239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北农民" group-title="河北本地",河北农民
+http://fn.122020.xyz:4000/udp/239.253.92.176:6006
+#EXTINF:-1 tvg-name="河北农民" group-title="河北本地",河北农民
+http://119.251.35.206:4000/udp/239.253.92.176:6006
+#EXTINF:-1 tvg-name="河北三佳购物" group-title="河北本地",河北三佳购物
+http://fn.122020.xyz:4000/udp/239.253.92.24:8130
+#EXTINF:-1 tvg-name="河北三佳购物" group-title="河北本地",河北三佳购物
+http://119.251.35.206:4000/udp/239.253.92.24:8130
+#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
+http://60.4.28.38:8077/rtp/239.253.92.176:6006
+#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
+http://121.29.141.231:4022/rtp/239.253.92.176:6006
+#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
+rtp://239.255.2.25:8138
+#EXTINF:-1 tvg-name="河北三农" group-title="河北本地",河北三农
+rtp://239.253.92.176:6006
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
+http://fn.122020.xyz:4000/udp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
+http://119.251.35.206:4000/udp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
+http://60.4.28.38:8077/rtp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="河北本地",河北少儿科教
+http://121.29.141.231:4022/rtp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北文旅" group-title="河北本地",河北文旅
+rtp://239.253.94.1:6600
+#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
+http://fn.122020.xyz:4000/udp/239.253.92.175:6005
+#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
+http://119.251.35.206:4000/udp/239.253.92.175:6005
+#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
+http://60.4.28.38:8077/rtp/239.253.92.175:6005
+#EXTINF:-1 tvg-name="河北文旅公共" group-title="河北本地",河北文旅公共
+http://121.29.141.231:4022/rtp/239.253.92.175:6005
+#EXTINF:-1 tvg-name="河北文旅·公共" group-title="河北本地",河北文旅·公共
+igmp://239.254.200.22:6000
+#EXTINF:-1 tvg-name="河北文旅慢直播" group-title="河北本地",河北文旅慢直播
+http://fn.122020.xyz:4000/udp/239.253.94.1:6600
+#EXTINF:-1 tvg-name="河北文旅慢直播" group-title="河北本地",河北文旅慢直播
+http://119.251.35.206:4000/udp/239.253.94.1:6600
+#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
+rtp://239.253.92.173:6003
+#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
+rtp://239.253.92.175:6005
+#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
+rtp://239.254.200.20:6000
+#EXTINF:-1 tvg-name="河北文旅体育" group-title="河北本地",河北文旅体育
+rtp://239.254.200.22:6000
+#EXTINF:-1 tvg-name="河北影视" group-title="河北本地",河北影视
+rtp://239.255.2.22:8120
+#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
+http://fn.122020.xyz:4000/udp/239.253.92.173:6003
+#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
+http://119.251.35.206:4000/udp/239.253.92.173:6003
+#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
+http://60.4.28.38:8077/rtp/239.253.92.173:6003
+#EXTINF:-1 tvg-name="河北影视剧" group-title="河北本地",河北影视剧
+http://121.29.141.231:4022/rtp/239.253.92.173:6003
+#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
+http://fn.122020.xyz:4000/udp/239.253.93.170:6338
+#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
+http://119.251.35.206:4000/udp/239.253.93.170:6338
+#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
+rtp://239.255.3.52:9772
+#EXTINF:-1 tvg-name="河北杂技" group-title="河北本地",河北杂技
+rtp://239.253.93.170:6338
+#EXTINF:-1 tvg-name="衡水公共" group-title="河北本地",衡水公共
+rtp://239.255.2.64:8372
+#EXTINF:-1 tvg-name="衡水公共" group-title="河北本地",衡水公共
+rtp://239.254.200.149:6000
+#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
+http://fn.122020.xyz:4000/udp/239.253.93.7:6160
+#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
+http://119.251.35.206:4000/udp/239.253.93.7:6160
+#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
+http://60.4.28.38:8077/rtp/239.253.93.7:6160
+#EXTINF:-1 tvg-name="衡水经济科教" group-title="河北本地",衡水经济科教
+http://121.29.141.231:4022/rtp/239.253.93.7:6160
+#EXTINF:-1 tvg-name="衡水新闻" group-title="河北本地",衡水新闻
+rtp://239.255.2.62:8360
+#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
+http://fn.122020.xyz:4000/udp/239.253.93.3:6154
+#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
+http://119.251.35.206:4000/udp/239.253.93.3:6154
+#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
+http://60.4.28.38:8077/rtp/239.253.93.3:6154
+#EXTINF:-1 tvg-name="衡水新闻综合" group-title="河北本地",衡水新闻综合
+http://121.29.141.231:4022/rtp/239.253.93.3:6154
+#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
+http://fn.122020.xyz:4000/udp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
+http://119.251.35.206:4000/udp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
+http://60.4.28.38:8077/rtp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="睛彩河北" group-title="河北本地",睛彩河北
+http://121.29.141.231:4022/rtp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
+rtp://239.255.2.54:8312
+#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
+rtp://239.253.92.166:6037
+#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
+rtp://239.254.200.184:6000
+#EXTINF:-1 tvg-name="廊坊公共" group-title="河北本地",廊坊公共
+igmp://239.254.200.184:6000
+#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
+http://fn.122020.xyz:4000/udp/239.253.92.166:6037
+#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
+http://119.251.35.206:4000/udp/239.253.92.166:6037
+#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
+http://60.4.28.38:8077/rtp/239.253.92.166:6037
+#EXTINF:-1 tvg-name="廊坊生活" group-title="河北本地",廊坊生活
+http://121.29.141.231:4022/rtp/239.253.92.166:6037
+#EXTINF:-1 tvg-name="廊坊新闻" group-title="河北本地",廊坊新闻
+rtp://239.253.92.164:6036
+#EXTINF:-1 tvg-name="廊坊新闻" group-title="河北本地",廊坊新闻
+rtp://239.254.200.183:6000
+#EXTINF:-1 tvg-name="廊坊新闻" group-title="河北本地",廊坊新闻
+igmp://239.254.200.183:6000
+#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
+http://fn.122020.xyz:4000/udp/239.253.92.164:6036
+#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
+http://119.251.35.206:4000/udp/239.253.92.164:6036
+#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.164:6036
+#EXTINF:-1 tvg-name="廊坊新闻综合" group-title="河北本地",廊坊新闻综合
+http://121.29.141.231:4022/rtp/239.253.92.164:6036
+#EXTINF:-1 tvg-name="廊坊综合" group-title="河北本地",廊坊综合
+rtp://239.255.2.53:8306
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+http://fn.122020.xyz:4000/udp/239.253.94.2:6601
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+http://fn.122020.xyz:4000/udp/239.253.94.3:6602
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+http://fn.122020.xyz:4000/udp/239.253.94.4:6603
+#EXTINF:-1 tvg-name="美丽河北" group-title="河北本地",美丽河北
+http://fn.122020.xyz:4000/udp/239.253.94.5:6604
+#EXTINF:-1 tvg-name="美丽河北01" group-title="河北本地",美丽河北01
+rtp://239.253.94.2:6601
+#EXTINF:-1 tvg-name="美丽河北02" group-title="河北本地",美丽河北02
+rtp://239.253.94.3:6602
+#EXTINF:-1 tvg-name="美丽河北03" group-title="河北本地",美丽河北03
+rtp://239.253.94.4:6603
+#EXTINF:-1 tvg-name="美丽河北04" group-title="河北本地",美丽河北04
+rtp://239.253.94.5:6604
+#EXTINF:-1 tvg-name="美丽河北05" group-title="河北本地",美丽河北05
+rtp://239.253.94.6:6605
+#EXTINF:-1 tvg-name="美丽河北06" group-title="河北本地",美丽河北06
+rtp://239.253.94.7:6606
+#EXTINF:-1 tvg-name="美丽河北07" group-title="河北本地",美丽河北07
+rtp://239.253.94.8:6607
+#EXTINF:-1 tvg-name="美丽河北08" group-title="河北本地",美丽河北08
+rtp://239.253.94.9:6608
+#EXTINF:-1 tvg-name="美丽河北09" group-title="河北本地",美丽河北09
+rtp://239.253.94.10:6609
+#EXTINF:-1 tvg-name="美丽河北10" group-title="河北本地",美丽河北10
+rtp://239.253.94.11:6610
+#EXTINF:-1 tvg-name="美丽河北11" group-title="河北本地",美丽河北11
+rtp://239.253.94.12:6611
+#EXTINF:-1 tvg-name="美丽河北12" group-title="河北本地",美丽河北12
+rtp://239.253.94.13:6612
+#EXTINF:-1 tvg-name="美丽河北13" group-title="河北本地",美丽河北13
+rtp://239.253.94.14:6613
+#EXTINF:-1 tvg-name="美丽河北14" group-title="河北本地",美丽河北14
+rtp://239.253.94.15:6614
+#EXTINF:-1 tvg-name="美丽河北15" group-title="河北本地",美丽河北15
+rtp://239.253.94.16:6615
+#EXTINF:-1 tvg-name="美丽河北16" group-title="河北本地",美丽河北16
+rtp://239.253.94.17:6616
+#EXTINF:-1 tvg-name="美丽河北17" group-title="河北本地",美丽河北17
+rtp://239.253.94.18:6617
+#EXTINF:-1 tvg-name="美丽河北18" group-title="河北本地",美丽河北18
+rtp://239.253.94.19:6618
+#EXTINF:-1 tvg-name="美丽河北19" group-title="河北本地",美丽河北19
+rtp://239.253.94.20:6619
+#EXTINF:-1 tvg-name="美丽河北20" group-title="河北本地",美丽河北20
+rtp://239.253.94.21:6620
+#EXTINF:-1 tvg-name="美丽河北21" group-title="河北本地",美丽河北21
+rtp://239.253.94.22:6621
+#EXTINF:-1 tvg-name="美丽河北22" group-title="河北本地",美丽河北22
+rtp://239.253.94.23:6622
+#EXTINF:-1 tvg-name="美丽河北23" group-title="河北本地",美丽河北23
+rtp://239.253.94.24:6623
+#EXTINF:-1 tvg-name="美丽河北24" group-title="河北本地",美丽河北24
+rtp://239.253.94.25:6624
+#EXTINF:-1 tvg-name="美丽河北25" group-title="河北本地",美丽河北25
+rtp://239.253.94.26:6625
+#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
+http://fn.122020.xyz:4000/udp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
+http://119.251.35.206:4000/udp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛1" group-title="河北本地",秦皇岛1
+rtp://239.255.2.45:8258
+#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
+http://fn.122020.xyz:4000/udp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
+http://119.251.35.206:4000/udp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛2" group-title="河北本地",秦皇岛2
+rtp://239.255.2.46:8264
+#EXTINF:-1 tvg-name="秦皇岛3" group-title="河北本地",秦皇岛3
+rtp://239.255.2.47:8270
+#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
+http://60.4.28.38:8077/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
+http://121.29.141.231:4022/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
+rtp://239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共" group-title="河北本地",秦皇岛公共
+rtp://239.254.200.40:6000
+#EXTINF:-1 tvg-name="秦皇岛民生" group-title="河北本地",秦皇岛民生
+igmp://239.254.200.40:6000
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
+http://121.29.141.231:4022/rtp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
+rtp://239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" group-title="河北本地",秦皇岛新闻综合
+rtp://239.253.92.54:6023
+#EXTINF:-1 tvg-name="秦皇岛影视" group-title="河北本地",秦皇岛影视
+rtp://239.254.200.41:6000
+#EXTINF:-1 tvg-name="秦皇岛影视" group-title="河北本地",秦皇岛影视
+igmp://239.254.200.41:6000
+#EXTINF:-1 tvg-name="三河" group-title="河北本地",三河
+rtp://239.255.3.28:9668
+#EXTINF:-1 tvg-name="三河电视" group-title="河北本地",三河电视
+rtp://239.253.93.143:6311
+#EXTINF:-1 tvg-name="三河电视" group-title="河北本地",三河电视
+rtp://239.254.201.113:5315
+#EXTINF:-1 tvg-name="三河电视" group-title="河北本地",三河电视
+igmp://239.254.201.113:5315
+#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
+http://fn.122020.xyz:4000/udp/239.253.93.143:6311
+#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
+http://119.251.35.206:4000/udp/239.253.93.143:6311
+#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
+http://60.4.28.38:8077/rtp/239.253.93.143:6311
+#EXTINF:-1 tvg-name="三河综合" group-title="河北本地",三河综合
+http://121.29.141.231:4022/rtp/239.253.93.143:6311
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
+http://fn.122020.xyz:4000/udp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
+http://119.251.35.206:4000/udp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
+http://60.4.28.38:8077/rtp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="河北本地",石家庄城市服务
+http://121.29.141.231:4022/rtp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
+rtp://239.255.2.36:8204
+#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
+rtp://239.254.200.31:6000
+#EXTINF:-1 tvg-name="石家庄都市" group-title="河北本地",石家庄都市
+igmp://239.254.200.31:6000
+#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
+rtp://239.255.2.35:8198
+#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
+rtp://239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄生活" group-title="河北本地",石家庄生活
+rtp://239.254.200.30:6000
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
+http://fn.122020.xyz:4000/udp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
+http://119.251.35.206:4000/udp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
+http://60.4.28.38:8077/rtp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="河北本地",石家庄文化娱乐
+http://121.29.141.231:4022/rtp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
+http://fn.122020.xyz:4000/udp/239.253.92.149:6035
+#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
+http://119.251.35.206:4000/udp/239.253.92.149:6035
+#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.149:6035
+#EXTINF:-1 tvg-name="石家庄新闻综合" group-title="河北本地",石家庄新闻综合
+http://121.29.141.231:4022/rtp/239.253.92.149:6035
+#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
+rtp://239.255.2.34:8192
+#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
+rtp://239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄娱乐" group-title="河北本地",石家庄娱乐
+rtp://239.254.200.29:6000
+#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
+http://fn.122020.xyz:4000/udp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
+http://119.251.35.206:4000/udp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
+http://60.4.28.38:8077/rtp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山公共" group-title="河北本地",唐山公共
+http://121.29.141.231:4022/rtp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
+http://fn.122020.xyz:4000/udp/239.253.92.126:6026
+#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
+http://119.251.35.206:4000/udp/239.253.92.126:6026
+#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
+http://60.4.28.38:8077/rtp/239.253.92.126:6026
+#EXTINF:-1 tvg-name="唐山生活服务" group-title="河北本地",唐山生活服务
+http://121.29.141.231:4022/rtp/239.253.92.126:6026
+#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
+http://fn.122020.xyz:4000/udp/239.253.92.245:6089
+#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
+http://119.251.35.206:4000/udp/239.253.92.245:6089
+#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.245:6089
+#EXTINF:-1 tvg-name="唐山新闻综合" group-title="河北本地",唐山新闻综合
+http://121.29.141.231:4022/rtp/239.253.92.245:6089
+#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
+http://fn.122020.xyz:4000/udp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
+http://119.251.35.206:4000/udp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
+http://60.4.28.38:8077/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视" group-title="河北本地",唐山影视
+http://121.29.141.231:4022/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山综合" group-title="河北本地",唐山综合
+rtp://239.255.2.48:8276
+#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
+http://fn.122020.xyz:4000/udp/239.253.93.10:6163
+#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
+http://119.251.35.206:4000/udp/239.253.93.10:6163
+#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
+http://60.4.28.38:8077/rtp/239.253.93.10:6163
+#EXTINF:-1 tvg-name="邢台城市生活" group-title="河北本地",邢台城市生活
+http://121.29.141.231:4022/rtp/239.253.93.10:6163
+#EXTINF:-1 tvg-name="邢台生活" group-title="河北本地",邢台生活
+rtp://239.255.2.67:8390
+#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
+http://fn.122020.xyz:4000/udp/239.253.93.8:6161
+#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
+http://119.251.35.206:4000/udp/239.253.93.8:6161
+#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
+http://60.4.28.38:8077/rtp/239.253.93.8:6161
+#EXTINF:-1 tvg-name="邢台综合" group-title="河北本地",邢台综合
+http://121.29.141.231:4022/rtp/239.253.93.8:6161
+#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
+http://fn.122020.xyz:4000/udp/239.253.92.225:8115
+#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
+http://119.251.35.206:4000/udp/239.253.92.225:8115
+#EXTINF:-1 tvg-name="张家口1" group-title="河北本地",张家口1
+rtp://239.255.2.41:8234
+#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
+http://fn.122020.xyz:4000/udp/239.253.92.226:8116
+#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
+http://119.251.35.206:4000/udp/239.253.92.226:8116
+#EXTINF:-1 tvg-name="张家口2" group-title="河北本地",张家口2
+rtp://239.255.2.42:8240
+#EXTINF:-1 tvg-name="张家口公共" group-title="河北本地",张家口公共
+rtp://239.253.92.226:8116
+#EXTINF:-1 tvg-name="张家口公共" group-title="河北本地",张家口公共
+rtp://239.254.200.36:6000
+#EXTINF:-1 tvg-name="张家口公共" group-title="河北本地",张家口公共
+igmp://239.254.200.36:6000
+#EXTINF:-1 tvg-name="张家口新闻综合" group-title="河北本地",张家口新闻综合
+rtp://239.253.92.225:8115
+#EXTINF:-1 tvg-name="张家口新闻综合" group-title="河北本地",张家口新闻综合
+rtp://239.254.200.35:6000
+#EXTINF:-1 tvg-name="张家口新闻综合" group-title="河北本地",张家口新闻综合
+igmp://239.254.200.35:6000
+#EXTINF:-1 tvg-name="涿州" group-title="河北本地",涿州
+rtp://239.255.2.166:8984
+#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
+http://fn.122020.xyz:4000/udp/239.253.93.27:6180
+#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
+http://119.251.35.206:4000/udp/239.253.93.27:6180
+#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
+rtp://239.253.93.27:6180
+#EXTINF:-1 tvg-name="涿州电视" group-title="河北本地",涿州电视
+rtp://239.254.201.17:5261
+#EXTINF:-1 tvg-name="涿州电视台" group-title="河北本地",涿州电视台
+http://60.4.28.38:8077/rtp/239.253.93.27:6180
+#EXTINF:-1 tvg-name="涿州电视台" group-title="河北本地",涿州电视台
+http://121.29.141.231:4022/rtp/239.253.93.27:6180
 #EXTINF:-1 tvg-name="CETV" group-title="教育频道",CETV
 rtp://239.253.93.164:6440
 #EXTINF:-1 tvg-name="CETV" group-title="教育频道",CETV
