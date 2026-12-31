@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-31 15:53:33",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/badboys88888/IPTV/main/hebiptv.txt",
+      "status": "ok",
+      "entries": 664
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AbaloneHunter/iptv-zb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt",
+      "status": "ok",
+      "entries": 214
+    },
+    {
+      "url": "https://raw.githubusercontent.com/chenfy840/iptvz/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt",
+      "status": "ok",
+      "entries": 214
+    },
+    {
+      "url": "https://raw.githubusercontent.com/xiaolong-nihao/iptvzb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt",
+      "status": "ok",
+      "entries": 214
+    },
+    {
+      "url": "https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E7%BB%84%E6%92%AD.txt",
+      "status": "ok",
+      "entries": 369
+    },
+    {
+      "url": "https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E5%8D%95%E6%92%AD.txt",
+      "status": "ok",
+      "entries": 338
+    }
+  ],
+  "raw_entries": 2013,
+  "channels": 482,
+  "output": {
+    "txt": "./hebei_inner.txt",
+    "m3u": "./hebei_inner.m3u"
+  }
+}

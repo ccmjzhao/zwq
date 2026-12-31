@@ -1,0 +1,17 @@
+# 河北内网源地址清单：一行一个 URL，以 # 开头为注释
+# 想加自己的源（本地 udpxy 清单、自己的 txt/m3u 订阅）直接追加一行即可
+# 支持 txt 格式（频道名,地址 / #genre# 分组）与 m3u 格式
+
+# —— 河北联通组播（社区维护，更新较勤）——
+https://raw.githubusercontent.com/badboys88888/IPTV/main/hebiptv.txt
+https://raw.githubusercontent.com/AbaloneHunter/iptv-zb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt
+https://raw.githubusercontent.com/chenfy840/iptvz/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt
+https://raw.githubusercontent.com/xiaolong-nihao/iptvzb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt
+
+# —— 河北电信组播 / 单播（ikou 系）——
+https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E7%BB%84%E6%92%AD.txt
+https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E5%8D%95%E6%92%AD.txt
+
+# —— 本地/自建源示例（取消注释后改成自己的地址）——
+# http://192.168.50.1:4022/status
+# http://你的udpxy或rtp2httpd地址/hebei.m3u
