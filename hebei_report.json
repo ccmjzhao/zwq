@@ -1,41 +1,93 @@
 {
-  "generated_at": "2026-12-31 15:53:33",
+  "generated_at": "2026-12-31 16:08:31",
   "sources": [
     {
+      "url": "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/mobile.txt",
+      "provider": "移动",
+      "status": "ok",
+      "entries": 280
+    },
+    {
       "url": "https://raw.githubusercontent.com/badboys88888/IPTV/main/hebiptv.txt",
+      "provider": "联通",
       "status": "ok",
       "entries": 664
     },
     {
+      "url": "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/unicom.txt",
+      "provider": "联通",
+      "status": "ok",
+      "entries": 414
+    },
+    {
       "url": "https://raw.githubusercontent.com/AbaloneHunter/iptv-zb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt",
+      "provider": "联通",
       "status": "ok",
       "entries": 214
     },
     {
       "url": "https://raw.githubusercontent.com/chenfy840/iptvz/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt",
+      "provider": "联通",
       "status": "ok",
       "entries": 214
     },
     {
       "url": "https://raw.githubusercontent.com/xiaolong-nihao/iptvzb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt",
+      "provider": "联通",
       "status": "ok",
       "entries": 214
     },
     {
       "url": "https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E7%BB%84%E6%92%AD.txt",
+      "provider": "电信",
       "status": "ok",
       "entries": 369
     },
     {
       "url": "https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E5%8D%95%E6%92%AD.txt",
+      "provider": "电信",
       "status": "ok",
       "entries": 338
+    },
+    {
+      "url": "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/telecom.txt",
+      "provider": "电信",
+      "status": "ok",
+      "entries": 332
     }
   ],
-  "raw_entries": 2013,
-  "channels": 482,
+  "raw_entries": 3039,
+  "channels": 713,
+  "providers": {
+    "移动": {
+      "entries": 280,
+      "channels": 269
+    },
+    "联通": {
+      "entries": 1720,
+      "channels": 461
+    },
+    "电信": {
+      "entries": 1039,
+      "channels": 397
+    }
+  },
   "output": {
-    "txt": "./hebei_inner.txt",
-    "m3u": "./hebei_inner.m3u"
+    "all": {
+      "txt": "hebei_inner.txt",
+      "m3u": "hebei_inner.m3u"
+    },
+    "移动": {
+      "txt": "hebei_inner_mobile.txt",
+      "m3u": "hebei_inner_mobile.m3u"
+    },
+    "联通": {
+      "txt": "hebei_inner_unicom.txt",
+      "m3u": "hebei_inner_unicom.m3u"
+    },
+    "电信": {
+      "txt": "hebei_inner_telecom.txt",
+      "m3u": "hebei_inner_telecom.m3u"
+    }
   }
 }

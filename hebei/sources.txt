@@ -1,17 +1,29 @@
-# 河北内网源地址清单：一行一个 URL，以 # 开头为注释
-# 想加自己的源（本地 udpxy 清单、自己的 txt/m3u 订阅）直接追加一行即可
-# 支持 txt 格式（频道名,地址 / #genre# 分组）与 m3u 格式
+# 河北内网源地址清单
+# 一行一个 URL，以 # 开头为注释；
+# 用 [provider:移动] / [provider:联通] / [provider:电信] 给下面的源打运营商标签，
+# 脚本会额外产出该运营商的单独列表（hebei_inner_mobile.txt 等）；
+# 没有打标签的源只进总表。
+# 支持 txt（频道名,地址 或 #genre# 分组）与 m3u 两种格式，可混用。
 
-# —— 河北联通组播（社区维护，更新较勤）——
+# ============ 河北移动（组播网段 239.255.x.x，rtp:// 直连）============
+[provider:移动]
+https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/mobile.txt
+
+# ============ 河北联通（组播网段 239.253.x.x）============
+[provider:联通]
 https://raw.githubusercontent.com/badboys88888/IPTV/main/hebiptv.txt
+https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/unicom.txt
 https://raw.githubusercontent.com/AbaloneHunter/iptv-zb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt
 https://raw.githubusercontent.com/chenfy840/iptvz/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt
 https://raw.githubusercontent.com/xiaolong-nihao/iptvzb/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A.txt
 
-# —— 河北电信组播 / 单播（ikou 系）——
+# ============ 河北电信（组播网段 239.254.x.x）============
+[provider:电信]
 https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E7%BB%84%E6%92%AD.txt
 https://raw.githubusercontent.com/akumajac/hebei-iptv/main/%E5%8D%95%E6%92%AD.txt
+https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/telecom.txt
 
-# —— 本地/自建源示例（取消注释后改成自己的地址）——
+# ============ 本地 / 自建源（无标签，只进总表）============
+# 自己的 udpxy、rtp2httpd、msd_lite 台账直接加在这里
 # http://192.168.50.1:4022/status
-# http://你的udpxy或rtp2httpd地址/hebei.m3u
+# http://你的内网地址/hebei.m3u

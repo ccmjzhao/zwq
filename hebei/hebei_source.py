@@ -4,19 +4,18 @@
 河北内网源自动采集脚本
 ======================
 
-把公开维护的河北 IPTV 内网源（联通/电信组播、udpxy/rtp2httpd 代理）自动聚合、清洗、
-去重，输出 nTv / tvbox / DIYP 等播放器可直接订阅的 txt 与 m3u 列表。
+把公开维护的河北 IPTV 内网源（移动/联通/电信 组播地址、udpxy / rtp2httpd 代理）
+自动聚合、清洗、去重，输出 nTv / tvbox / DIYP 等播放器可直接订阅的 txt 与 m3u。
+
+输出按运营商拆分：总表 hebei_inner.txt / hebei_inner.m3u，
+另加 hebei_inner_mobile.txt、hebei_inner_unicom.txt、hebei_inner_telecom.txt
+（只有清单里配了对应运营商源时才会生成，家里装的哪家宽带就用哪份）。
 
 用法：
     python3 hebei/hebei_source.py                        # 采集并输出到当前目录
-    python3 hebei/hebei_source.py --verify               # 额外做拉流可用性检测（需能访问代理）
+    python3 hebei/hebei_source.py --verify               # 额外做拉流可用性检测
     python3 hebei/hebei_source.py --out-dir . --verify --workers 32
     python3 hebei/hebei_source.py --sources hebei/sources.txt
-
-输出：
-    hebei_inner.txt    分组 txt（频道名,地址），nTv 订阅地址直接填这个文件
-    hebei_inner.m3u    m3u 播放列表，带 group-title
-    hebei_report.json  本次采集统计（每个源抓到多少条、去重后多少条）
 """
 from __future__ import annotations
 
@@ -25,7 +24,6 @@ import json
 import os
 import re
 import sys
-import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
@@ -37,17 +35,20 @@ except ImportError:
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-# 可播放/可识别的地址前缀
+# 可识别的地址前缀
 PLAYABLE_PREFIX = ("http://", "https://", "rtp://", "udp://", "igmp://", "rtsp://")
+
+# 运营商 -> 输出文件名后缀
+PROVIDER_SLUG = {"移动": "mobile", "联通": "unicom", "电信": "telecom", "广电": "cable"}
 
 # 河北本地频道关键字（用于分组优先展示）
 HEBEI_CITIES = ("河北", "石家庄", "唐山", "秦皇岛", "邯郸", "邢台", "保定", "张家口",
                 "承德", "沧州", "廊坊", "衡水", "雄安", "定州", "辛集", "涿州", "三河")
 
-# 频道名归一化：此处为精确替换表，顺序有讲究（先长后短）
+# 频道名归一化替换表（顺序有讲究：先长后短）
 NAME_RULES = [
     ("中央", "CCTV"), ("CCTV-", "CCTV"), ("CCTV ", "CCTV"),
-    ("高清", ""), ("超高清", "4K"), ("标清", ""), ("蓝光", ""),
+    ("超高清", "4K"), ("高清", ""), ("标清", ""), ("蓝光", ""),
     ("HD", ""), ("SD", ""), ("频道", ""),
     ("PLUS", "+"), ("plus", "+"), ("＋", "+"),
     ("（", "("), ("）", ")"), ("(", ""), (")", ""),
@@ -67,6 +68,10 @@ NAME_RULES = [
 GENRE_RE = re.compile(r"^#*\s*(?P<name>[^,，]+?)\s*[，,]\s*#genre#\s*$", re.I)
 LINE_RE = re.compile(r"^(?P<name>[^,，]+?)\s*[，,]\s*(?P<url>(?:https?|rtp|udp|igmp|rtsp)://\S+)$", re.I)
 EXTINF_RE = re.compile(r'^#EXTINF:.*?(?:tvg-name="(?P<tvg>[^"]*)")?.*?,(?P<name>.*)$', re.I)
+PROVIDER_RE = re.compile(r"^\[provider[:：]\s*(?P<name>[^\]]+)\]\s*$", re.I)
+PRIVATE_RE = re.compile(r"://(?:10\.|127\.|169\.254\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)")
+
+ORDER = ["河北本地", "央视频道", "卫视频道", "教育频道", "其他频道"]
 
 
 def log(msg: str) -> None:
@@ -91,15 +96,14 @@ def normalize(name: str) -> str:
     name = name.strip()
     for old, new in NAME_RULES:
         name = name.replace(old, new)
-    name = name.strip("-—_ ")
-    return name
+    return name.strip("-—_ ")
 
 
 def parse_text(text: str):
-    """解析 txt / 类 m3u 文本，返回 [(group, name, url), ...]。"""
+    """解析 txt / m3u 文本，返回 [(group, name, url), ...]。"""
     rows = []
     group = ""
-    pending_extinf = None
+    pending = None
     for raw in text.splitlines():
         line = raw.strip().lstrip("\ufeff")
         if not line or line.startswith("---") or line.startswith("//"):
@@ -111,16 +115,16 @@ def parse_text(text: str):
             continue
 
         if line.upper().startswith("#EXTINF"):
-            pending_extinf = EXTINF_RE.match(line)
+            pending = EXTINF_RE.match(line)
             continue
 
-        if pending_extinf is not None:
+        if pending is not None:
             if line.lower().startswith(PLAYABLE_PREFIX):
-                nm = (pending_extinf.group("tvg") or pending_extinf.group("name") or "").strip()
+                nm = (pending.group("tvg") or pending.group("name") or "").strip()
                 rows.append((group, nm, line))
-                pending_extinf = None
+                pending = None
                 continue
-            pending_extinf = None
+            pending = None
 
         line = re.sub(r"^[-*+]\s*", "", line)  # 去掉 markdown 列表符号
         if line.lower().startswith(PLAYABLE_PREFIX):
@@ -134,7 +138,7 @@ def parse_text(text: str):
 def classify(name: str) -> str:
     if name.upper().startswith(("CCTV", "CGTN")):
         return "央视频道"
-    if name.endswith("卫视") or "卫视" in name:
+    if "卫视" in name:
         return "卫视频道"
     if any(city in name for city in HEBEI_CITIES):
         return "河北本地"
@@ -145,9 +149,6 @@ def classify(name: str) -> str:
 
 def is_multicast(url: str) -> bool:
     return url.lower().startswith(("rtp://", "udp://", "igmp://", "rtsp://"))
-
-
-PRIVATE_RE = re.compile(r"://(?:10\.|127\.|169\.254\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)")
 
 
 def is_private_host(url: str) -> bool:
@@ -200,27 +201,79 @@ def probe(url: str, timeout: float = 5.0) -> bool:
         return False
 
 
-def load_source_list(path: str) -> list[str]:
-    urls = []
+def load_source_list(path: str) -> list[tuple[str, str]]:
+    """读取源清单，返回 [(url, provider), ...]。
+
+    支持用 [provider:移动] 这样的行给后面的源打运营商标签，
+    没打标签的源计入总表、不进任何运营商分表。
+    """
+    items: list[tuple[str, str]] = []
+    provider = ""
     with open(path, "r", encoding="utf-8") as fh:
-        for line in fh:
-            line = line.strip()
+        for raw in fh:
+            line = raw.strip()
             if not line or line.startswith("#"):
                 continue
-            urls.append(line)
-    return urls
+            m = PROVIDER_RE.match(line)
+            if m:
+                provider = m.group("name").strip()
+                continue
+            items.append((line, provider))
+    return items
+
+
+def build_grouped(merged: dict, provider: str | None, max_per_channel: int) -> dict[str, list[tuple[str, str]]]:
+    """按运营商（None = 全部）组织分组列表。"""
+    grouped: dict[str, list[tuple[str, str]]] = {g: [] for g in ORDER}
+    for name, slot in merged.items():
+        entries = [(p, a) for p, lst in slot["urls"].items() for a in lst]
+        entries.sort(key=lambda pa: url_rank(pa[1]))
+        if provider is not None:
+            entries = [(p, a) for p, a in entries if p == provider]
+        for _p, addr in entries[:max_per_channel]:
+            grouped[classify(name)].append((name, addr))
+    for g in grouped:
+        grouped[g].sort(key=lambda x: (channel_rank(x[0]), url_rank(x[1])))
+    return grouped
+
+
+def write_lists(out_dir: str, stem: str, grouped: dict, title: str) -> tuple[str, str] | None:
+    """写出一份 txt + m3u，返回路径；没有内容时返回 None。"""
+    total = sum(len(v) for v in grouped.values())
+    if not total:
+        return None
+    txt_path = os.path.join(out_dir, f"{stem}.txt")
+    m3u_path = os.path.join(out_dir, f"{stem}.m3u")
+    channels = {n for g in grouped.values() for n, _ in g}
+
+    with open(txt_path, "w", encoding="utf-8") as fh:
+        fh.write(f"# {title}\n")
+        fh.write(f"# 频道 {len(channels)} 个 / 地址 {total} 条\n")
+        for g in ORDER:
+            if not grouped[g]:
+                continue
+            fh.write(f"{g},#genre#\n")
+            for name, addr in grouped[g]:
+                fh.write(f"{name},{addr}\n")
+
+    with open(m3u_path, "w", encoding="utf-8") as fh:
+        fh.write("#EXTM3U\n")
+        for g in ORDER:
+            for name, addr in grouped[g]:
+                fh.write(f'#EXTINF:-1 tvg-name="{name}" group-title="{g}",{name}\n{addr}\n')
+    return txt_path, m3u_path
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="河北内网源自动采集")
+    ap = argparse.ArgumentParser(description="河北内网源自动采集（移动/联通/电信）")
     ap.add_argument("--sources", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources.txt"),
-                    help="源地址清单文件，一行一个 URL")
+                    help="源地址清单文件，一行一个 URL，可用 [provider:移动] 打标签")
     ap.add_argument("--out-dir", default=".", help="输出目录，默认当前目录")
     ap.add_argument("--verify", action="store_true", help="做拉流可用性检测（需要能访问代理地址）")
     ap.add_argument("--timeout", type=float, default=15.0, help="下载超时秒数")
     ap.add_argument("--probe-timeout", type=float, default=5.0, help="检测超时秒数")
     ap.add_argument("--workers", type=int, default=32, help="并发检测线程数")
-    ap.add_argument("--max-per-channel", type=int, default=3, help="同名频道最多保留几个备用地址")
+    ap.add_argument("--max-per-channel", type=int, default=4, help="同名频道最多保留几个备用地址")
     ap.add_argument("--keep-multicast", action="store_true", default=True,
                     help="保留 rtp/udp/igmp 原始组播地址（默认保留）")
     ap.add_argument("--keep-private", action="store_true",
@@ -234,85 +287,89 @@ def main() -> int:
     log(f"共 {len(src_list)} 个源，开始抓取……")
 
     report = {"generated_at": datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S"),
-              "sources": [], "raw_entries": 0, "channels": 0}
-    merged: dict[str, dict] = {}   # 规范化频道名 -> {"display": 原始名, "urls": [...]}
+              "sources": [], "raw_entries": 0, "channels": 0, "providers": {}}
+    # 频道名 -> {"display": 名称, "urls": {运营商: 地址列表}}
+    merged: dict[str, dict] = {}
 
-    for url in src_list:
-        log(f"- {url}")
+    for url, provider in src_list:
+        tag = f"[{provider}] " if provider else ""
+        log(f"- {tag}{url}")
         text = fetch(url, args.timeout)
         rows = parse_text(text) if text else []
-        report["sources"].append({"url": url, "status": "ok" if text else "failed", "entries": len(rows)})
+        report["sources"].append({"url": url, "provider": provider,
+                                  "status": "ok" if text else "failed", "entries": len(rows)})
         report["raw_entries"] += len(rows)
+        prov_stat = report["providers"].setdefault(provider or "未标注", {"entries": 0, "channels": set()})
+        prov_stat["entries"] += len(rows)
         for group, name, addr in rows:
             clean = normalize(name)
             if not clean or len(clean) > 40:
                 continue
+            if re.search(r"[【】\[\]<>]", clean) or "github.com" in addr:
+                continue  # 源文件里的来源标注行
             if not args.keep_multicast and is_multicast(addr):
                 continue
             if not args.keep_private and is_private_host(addr):
                 continue
-            slot = merged.setdefault(clean, {"display": clean, "urls": [], "source_group": group})
-            if addr not in slot["urls"]:
-                slot["urls"].append(addr)
+            slot = merged.setdefault(clean, {"display": clean, "urls": {}, "source_group": group})
+            bucket = slot["urls"].setdefault(provider, [])
+            if addr not in bucket:
+                bucket.append(addr)
+
+    for slot in merged.values():
+        for prov in slot["urls"]:
+            report["providers"].setdefault(prov or "未标注", {"entries": 0, "channels": set()})["channels"].add(slot["display"])
+    for stat in report["providers"].values():
+        stat["channels"] = len(stat["channels"])
 
     log(f"去重前 {report['raw_entries']} 条，合并后 {len(merged)} 个频道")
 
     # 可选：可用性检测，把可用地址排到前面
     if args.verify:
-        todo = [(name, addr) for name, slot in merged.items() for addr in slot["urls"] if not is_multicast(addr)]
+        todo = [(name, addr) for name, slot in merged.items()
+                for addr in [a for lst in slot["urls"].values() for a in lst] if not is_multicast(addr)]
         log(f"检测 {len(todo)} 个 http 代理地址（并发 {args.workers}）……")
         ok = set()
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             for (name, addr), alive in zip(todo, pool.map(lambda p: probe(p[1], args.probe_timeout), todo)):
                 if alive:
                     ok.add((name, addr))
-        if ok:
-            for name, slot in merged.items():
-                slot["urls"].sort(key=lambda a: ((name, a) not in ok, url_rank(a)))
-            verified = len(ok)
-        else:
-            verified = 0
-        report["verified"] = verified
-        log(f"  → 可用 {verified} 个")
+        for name, slot in merged.items():
+            for prov in slot["urls"]:
+                slot["urls"][prov].sort(key=lambda a: ((name, a) not in ok, url_rank(a)))
+        report["verified"] = len(ok)
+        log(f"  → 可用 {len(ok)} 个")
 
-    # 组织输出：分组 -> 频道列表
-    order = ["河北本地", "央视频道", "卫视频道", "教育频道", "其他频道"]
-    grouped: dict[str, list[tuple[str, str]]] = {g: [] for g in order}
-    for name, slot in merged.items():
-        urls = sorted(slot["urls"], key=url_rank)[: args.max_per_channel]
-        for addr in urls:
-            grouped[classify(name)].append((name, addr))
-    for g in grouped:
-        grouped[g].sort(key=lambda x: (channel_rank(x[0]), url_rank(x[1])))
-
+    # 输出：总表 + 各运营商分表
     os.makedirs(args.out_dir, exist_ok=True)
-    txt_path = os.path.join(args.out_dir, "hebei_inner.txt")
-    m3u_path = os.path.join(args.out_dir, "hebei_inner.m3u")
-    json_path = os.path.join(args.out_dir, "hebei_report.json")
+    outputs = {}
+    head = datetime.now(timezone(timedelta(hours=8)))
 
-    with open(txt_path, "w", encoding="utf-8") as fh:
-        fh.write(f"# 河北内网源 · 自动采集于 {report['generated_at']}\n")
-        fh.write(f"# 源 {len(src_list)} 个 / 频道 {len(merged)} 个\n")
-        for g in order:
-            if not grouped[g]:
-                continue
-            fh.write(f"{g},#genre#\n")
-            for name, addr in grouped[g]:
-                fh.write(f"{name},{addr}\n")
+    all_grouped = build_grouped(merged, None, args.max_per_channel)
+    res = write_lists(args.out_dir, "hebei_inner", all_grouped,
+                      f"河北内网源总表 · 采集于 {head:%Y-%m-%d %H:%M}")
+    if res:
+        outputs["all"] = {"txt": os.path.basename(res[0]), "m3u": os.path.basename(res[1])}
 
-    with open(m3u_path, "w", encoding="utf-8") as fh:
-        fh.write("#EXTM3U\n")
-        for g in order:
-            for name, addr in grouped[g]:
-                fh.write(f'#EXTINF:-1 tvg-name="{name}" group-title="{g}",{name}\n{addr}\n')
+    for prov in ("移动", "联通", "电信", "广电"):
+        if not any(prov in slot["urls"] for slot in merged.values()):
+            continue
+        grouped = build_grouped(merged, prov, args.max_per_channel)
+        slug = PROVIDER_SLUG.get(prov, prov)
+        res = write_lists(args.out_dir, f"hebei_inner_{slug}", grouped,
+                          f"河北{prov}内网源 · 采集于 {head:%Y-%m-%d %H:%M}")
+        if res:
+            outputs[prov] = {"txt": os.path.basename(res[0]), "m3u": os.path.basename(res[1])}
 
     report["channels"] = len(merged)
-    report["output"] = {"txt": txt_path, "m3u": m3u_path}
+    report["output"] = outputs
+    json_path = os.path.join(args.out_dir, "hebei_report.json")
     with open(json_path, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
 
-    total = sum(len(v) for v in grouped.values())
-    log(f"完成：{len(merged)} 个频道 / {total} 条地址 -> {txt_path}, {m3u_path}")
+    for key, files in outputs.items():
+        log(f"  {key}: {files['txt']} / {files['m3u']}")
+    log(f"完成：{len(merged)} 个频道")
     return 0
 
 
