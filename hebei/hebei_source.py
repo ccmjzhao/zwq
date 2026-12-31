@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
@@ -201,6 +202,24 @@ def probe(url: str, timeout: float = 5.0) -> bool:
         return False
 
 
+def measure(url: str, sample_sec: float = 3.0, timeout: float = 6.0) -> tuple[float, float]:
+    """测速：拉流采样 sample_sec 秒，返回 (Mbps, KB/s)。连不上返回 (0, 0)。"""
+    start = time.monotonic()
+    got = 0
+    try:
+        with requests.get(url, timeout=timeout, stream=True, headers={"User-Agent": UA}) as resp:
+            if resp.status_code not in (200, 206):
+                return 0.0, 0.0
+            for chunk in resp.iter_content(64 * 1024):
+                got += len(chunk)
+                if time.monotonic() - start >= sample_sec:
+                    break
+    except Exception:  # noqa: BLE001
+        return 0.0, 0.0
+    dur = max(time.monotonic() - start, 1e-3)
+    return got * 8 / dur / 1e6, got / dur / 1024
+
+
 def load_source_list(path: str) -> list[tuple[str, str]]:
     """读取源清单，返回 [(url, provider), ...]。
 
@@ -273,6 +292,13 @@ def main() -> int:
     ap.add_argument("--timeout", type=float, default=15.0, help="下载超时秒数")
     ap.add_argument("--probe-timeout", type=float, default=5.0, help="检测超时秒数")
     ap.add_argument("--workers", type=int, default=32, help="并发检测线程数")
+    ap.add_argument("--speed", action="store_true", help="测速并按 --min-speed 过滤，只保留够快的源")
+    ap.add_argument("--min-speed", type=float, default=1.0, help="测速阈值，默认 1")
+    ap.add_argument("--speed-unit", choices=["Mbps", "MBps"], default="Mbps",
+                    help="阈值单位：Mbps=码率 1Mbit/s（1M≈125KB/s），MBps=下载速度 1MB/s（≈8Mbit/s）")
+    ap.add_argument("--sample-sec", type=float, default=3.0, help="每个地址测速采样秒数")
+    ap.add_argument("--drop-untested", action="store_true",
+                    help="把无法测速的组播地址也一并丢弃（默认保留）")
     ap.add_argument("--max-per-channel", type=int, default=4, help="同名频道最多保留几个备用地址")
     ap.add_argument("--keep-multicast", action="store_true", default=True,
                     help="保留 rtp/udp/igmp 原始组播地址（默认保留）")
@@ -324,6 +350,48 @@ def main() -> int:
 
     log(f"去重前 {report['raw_entries']} 条，合并后 {len(merged)} 个频道")
 
+    # 可选：测速，只保留达到阈值的源
+    speeds: dict[str, dict] = {}
+    if args.speed:
+        min_mbps = args.min_speed if args.speed_unit == "Mbps" else args.min_speed * 8
+        all_addrs = list(dict.fromkeys(
+            a for slot in merged.values() for lst in slot["urls"].values() for a in lst))
+        testable = [a for a in all_addrs if not is_multicast(a)]
+        log(f"测速 {len(testable)} 个 http 地址（采样 {args.sample_sec:g}s / 并发 {args.workers} / "
+            f"阈值 {min_mbps:g}Mbps ≈ {min_mbps * 125:g}KB/s）……")
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            results = pool.map(lambda u: measure(u, args.sample_sec, args.probe_timeout), testable)
+            for addr, (mbps, kbs) in zip(testable, results):
+                speeds[addr] = {"mbps": round(mbps, 2), "kBs": round(kbs, 1)}
+
+        kept_mc = 0
+        for name in list(merged):
+            slot = merged[name]
+            for prov in list(slot["urls"]):
+                kept = []
+                for addr in slot["urls"][prov]:
+                    if is_multicast(addr):
+                        if args.drop_untested:
+                            continue
+                        kept_mc += 1
+                        kept.append(addr)
+                        continue
+                    if speeds.get(addr, {}).get("mbps", 0.0) >= min_mbps:
+                        kept.append(addr)
+                if kept:
+                    slot["urls"][prov] = kept
+                else:
+                    del slot["urls"][prov]
+            if not slot["urls"]:
+                del merged[name]
+
+        passed = sum(1 for v in speeds.values() if v["mbps"] >= min_mbps)
+        report["speed"] = {"threshold_mbps": min_mbps, "unit": args.speed_unit,
+                           "tested": len(testable), "passed": passed,
+                           "unreachable": sum(1 for v in speeds.values() if v["mbps"] <= 0),
+                           "kept_multicast": kept_mc}
+        log(f"  测速通过 {passed}/{len(testable)}，组播地址保留 {kept_mc} 条，剩余 {len(merged)} 个频道")
+
     # 可选：可用性检测，把可用地址排到前面
     if args.verify:
         todo = [(name, addr) for name, slot in merged.items()
@@ -363,6 +431,11 @@ def main() -> int:
 
     report["channels"] = len(merged)
     report["output"] = outputs
+    if speeds:
+        speed_path = os.path.join(args.out_dir, "hebei_speed.json")
+        with open(speed_path, "w", encoding="utf-8") as fh:
+            json.dump(speeds, fh, ensure_ascii=False, indent=2)
+        log(f"  测速明细：{speed_path}")
     json_path = os.path.join(args.out_dir, "hebei_report.json")
     with open(json_path, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)

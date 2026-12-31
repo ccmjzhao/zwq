@@ -12,6 +12,7 @@
 | `hebei_inner_unicom.txt` / `.m3u` | 河北联通（`239.253.x.x`） |
 | `hebei_inner_telecom.txt` / `.m3u` | 河北电信（`239.254.x.x`） |
 | `hebei_report.json` | 采集统计：每个源抓到多少条、各运营商多少频道 |
+| `hebei_speed.json` | 测速明细：每个 http 地址的实测 Mbps / KB/s（开了 `--speed` 才有） |
 
 家里装哪家宽带就订阅哪份，分表里不会混进别家运营商用不了的地址；`hebei_inner.txt` 是全量合并版。
 
@@ -37,6 +38,31 @@ python3 hebei/hebei_source.py --sources hebei/sources.txt --out-dir .
 | `--timeout` / `--probe-timeout` | 15 / 5 | 下载 / 检测超时 |
 | `--max-per-channel` | 4 | 同名频道最多保留几个备用地址 |
 | `--keep-private` | 关 | 保留指向他人局域网（192.168.x / 10.x / 172.16.x）的地址 |
+| `--speed` | 关 | 开启测速并按阈值过滤 |
+| `--min-speed` | 1 | 阈值，配合 `--speed-unit` 使用 |
+| `--speed-unit` | `Mbps` | `Mbps`＝码率（1M≈125KB/s）；`MBps`＝下载速度（1M≈8Mbit/s） |
+| `--sample-sec` | 3 | 每个地址采样秒数，越长越准越慢 |
+| `--drop-untested` | 关 | 连组播地址一起丢（默认保留，组播无法远程测速） |
+
+## 测速过滤
+
+```bash
+# 只保留实测 ≥1Mbps 的源（≈125KB/s），组播地址保留
+python3 hebei/hebei_source.py --speed --min-speed 1 --workers 64 --sample-sec 2
+
+# 只保留 ≥1MB/s（≈8Mbit/s）的源
+python3 hebei/hebei_source.py --speed --min-speed 1 --speed-unit MBps
+
+# 连组播也一起删，只要实测能跑的
+python3 hebei/hebei_source.py --speed --min-speed 1 --drop-untested
+```
+
+规则：
+
+- 每个 `http(s)` 地址拉流采样 `--sample-sec` 秒，按 `字节数×8÷耗时` 折算 Mbps，低于阈值直接剔除；
+- 连不上、超时、非 200 的地址 Mbps 记 0，同样剔除（本来就播不了）；
+- `rtp://` `udp://` `igmp://` `rtsp://` 只能在运营商内网解码，公网测不了，默认**原样保留**，要清掉加 `--drop-untested`；
+- 结果明细写进 `hebei_speed.json`，方便回看哪个源跑多快。
 
 ## 加源 / 换运营商
 
@@ -59,8 +85,9 @@ https://example.com/hebei.m3u
 
 ## 自动更新
 
-`.github/workflows/hebei-source.yml` 每天 UTC 20:17（北京 04:17）运行，也可在 Actions 页手动触发；
-有变化才提交，只改动上述输出文件。
+`.github/workflows/hebei-source.yml` 每天 UTC 20:17（北京 04:17）运行，默认带测速（阈值 1Mbps）；
+在 Actions 页手动触发时可以填 `min_speed`：填 `0` 表示本次不测速、保留全部台账，填其他数字即自定义阈值。
+有变化才提交，只改动输出文件。
 
 ## 说明与限制
 
