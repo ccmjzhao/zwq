@@ -169,8 +169,28 @@ def url_rank(url: str) -> int:
     return 3  # igmp:// / rtsp://
 
 
+try:  # 有 pypinyin 就按拼音排，没有则退回按字符排
+    from pypinyin import lazy_pinyin as _lazy_pinyin
+except ImportError:  # pragma: no cover
+    _lazy_pinyin = None
+
+
+def pinyin_key(name: str) -> str:
+    """频道名的排序键：中文转拼音、去掉符号空格、统一小写。"""
+    text = re.sub(r"[·・\s\-—_()（）]+", "", name)
+    if _lazy_pinyin is not None:
+        return "".join(_lazy_pinyin(text)).lower()
+    return text.lower()
+
+
+def name_key(name: str) -> list:
+    """按名称自然排序：字母拼音序，数字按数值比较（CCTV2 排在 CCTV10 前面）。"""
+    parts = [p for p in re.split(r"(\d+)", pinyin_key(name)) if p]
+    return [(0, int(p), "") if p.isdigit() else (1, 0, p) for p in parts]
+
+
 def channel_rank(name: str) -> tuple:
-    """频道排序：河北卫视置顶，河北本地按城市顺序，央视按台号，其余按名称。"""
+    """旧排序：河北卫视置顶，河北本地按城市顺序，央视按台号，其余按名称。"""
     if name.startswith("河北卫视"):
         return (-1, 0, name)
     for idx, city in enumerate(HEBEI_CITIES):
@@ -241,7 +261,8 @@ def load_source_list(path: str) -> list[tuple[str, str]]:
     return items
 
 
-def build_grouped(merged: dict, provider: str | None, max_per_channel: int) -> dict[str, list[tuple[str, str]]]:
+def build_grouped(merged: dict, provider: str | None, max_per_channel: int,
+                  sort_mode: str = "name") -> dict[str, list[tuple[str, str]]]:
     """按运营商（None = 全部）组织分组列表。"""
     grouped: dict[str, list[tuple[str, str]]] = {g: [] for g in ORDER}
     for name, slot in merged.items():
@@ -252,7 +273,10 @@ def build_grouped(merged: dict, provider: str | None, max_per_channel: int) -> d
         for _p, addr in entries[:max_per_channel]:
             grouped[classify(name)].append((name, addr))
     for g in grouped:
-        grouped[g].sort(key=lambda x: (channel_rank(x[0]), url_rank(x[1])))
+        if sort_mode == "rank":
+            grouped[g].sort(key=lambda x: (channel_rank(x[0]), url_rank(x[1])))
+        else:  # 按名称排序，同名频道内按地址优先级
+            grouped[g].sort(key=lambda x: (name_key(x[0]), url_rank(x[1])))
     return grouped
 
 
@@ -300,6 +324,8 @@ def main() -> int:
     ap.add_argument("--drop-untested", action="store_true",
                     help="把无法测速的组播地址也一并丢弃（默认保留）")
     ap.add_argument("--max-per-channel", type=int, default=4, help="同名频道最多保留几个备用地址")
+    ap.add_argument("--sort", choices=["name", "rank"], default="name",
+                    help="排序方式：name=按频道名称拼音序（默认），rank=河北卫视/城市/CCTV 台号置前")
     ap.add_argument("--keep-multicast", action="store_true", default=True,
                     help="保留 rtp/udp/igmp 原始组播地址（默认保留）")
     ap.add_argument("--keep-private", action="store_true",
@@ -413,7 +439,7 @@ def main() -> int:
     outputs = {}
     head = datetime.now(timezone(timedelta(hours=8)))
 
-    all_grouped = build_grouped(merged, None, args.max_per_channel)
+    all_grouped = build_grouped(merged, None, args.max_per_channel, args.sort)
     res = write_lists(args.out_dir, "hebei_inner", all_grouped,
                       f"河北内网源总表 · 采集于 {head:%Y-%m-%d %H:%M}")
     if res:
@@ -422,7 +448,7 @@ def main() -> int:
     for prov in ("移动", "联通", "电信", "广电"):
         if not any(prov in slot["urls"] for slot in merged.values()):
             continue
-        grouped = build_grouped(merged, prov, args.max_per_channel)
+        grouped = build_grouped(merged, prov, args.max_per_channel, args.sort)
         slug = PROVIDER_SLUG.get(prov, prov)
         res = write_lists(args.out_dir, f"hebei_inner_{slug}", grouped,
                           f"河北{prov}内网源 · 采集于 {head:%Y-%m-%d %H:%M}")

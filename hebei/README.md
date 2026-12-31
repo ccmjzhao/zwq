@@ -37,12 +37,21 @@ python3 hebei/hebei_source.py --sources hebei/sources.txt --out-dir .
 | `--workers` | 32 | 检测并发数 |
 | `--timeout` / `--probe-timeout` | 15 / 5 | 下载 / 检测超时 |
 | `--max-per-channel` | 4 | 同名频道最多保留几个备用地址 |
+| `--sort` | `name` | `name`＝按频道名拼音序（默认）；`rank`＝河北卫视/河北各市/CCTV 台号置前 |
 | `--keep-private` | 关 | 保留指向他人局域网（192.168.x / 10.x / 172.16.x）的地址 |
 | `--speed` | 关 | 开启测速并按阈值过滤 |
 | `--min-speed` | 1 | 阈值，配合 `--speed-unit` 使用 |
 | `--speed-unit` | `Mbps` | `Mbps`＝码率（1M≈125KB/s）；`MBps`＝下载速度（1M≈8Mbit/s） |
 | `--sample-sec` | 3 | 每个地址采样秒数，越长越准越慢 |
 | `--drop-untested` | 关 | 连组播地址一起丢（默认保留，组播无法远程测速） |
+
+## 排序规则
+
+默认 `--sort name`：每个分组内部按频道名**拼音序**排列，数字按数值比较（`CCTV2` 在 `CCTV10` 前面），
+同名频道按地址优先级排（公网 https/http 代理在前，组播在后）。装 `pypinyin` 才是标准拼音序，
+没装则退化为按字符编码排序；想恢复“河北卫视置顶、河北各市、CCTV 台号”的老顺序用 `--sort rank`。
+
+分组（`央视频道` / `河北本地` / `卫视频道` / `教育频道` / `其他频道`）的顺序固定，不随名称变化。
 
 ## 测速过滤
 
