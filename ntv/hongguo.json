@@ -1,0 +1,16 @@
+{
+  "sites": [
+    {
+      "key": "hongguo",
+      "name": "红果短剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": ""
+    }
+  ],
+  "lives": [],
+  "parses": []
+}
