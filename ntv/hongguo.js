@@ -222,7 +222,9 @@ export function searchContent(key, quick, pg) {
 export function playerContent(flag, id) {
   const url = String(id || "").trim();
   if (!url) return { parse: 0, url: "" };
-  return { parse: 0, url, header: "Referer=" + BASE + "/" };
+  // nTv 的播放结果 header 必须是 JSON 对象字符串（不是 "a=b@c=d" 那种），否则解析抛异常→「播放地址加载失败」
+  const header = '{"Referer":"' + BASE + '/","User-Agent":"' + UA + '"}';
+  return { parse: 0, url, header };
 }
 
 export default {
