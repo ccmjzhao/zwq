@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 09:26:08",
+  "generated_at": "2027-01-02 09:14:13",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Multicast/hebei/mobile.txt",
@@ -57,7 +57,7 @@
     }
   ],
   "raw_entries": 3039,
-  "channels": 691,
+  "channels": 682,
   "providers": {
     "移动": {
       "entries": 280,
@@ -76,8 +76,8 @@
     "threshold_mbps": 1.0,
     "unit": "Mbps",
     "tested": 1092,
-    "passed": 384,
-    "unreachable": 599,
+    "passed": 372,
+    "unreachable": 596,
     "kept_multicast": 1395,
     "kept_local": 0
   },
