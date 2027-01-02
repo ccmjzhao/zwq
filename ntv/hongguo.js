@@ -204,7 +204,12 @@ export function detailContent(ids) {
   return { list: [vod] };
 }
 
-const INDEX_URL = "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json";
+// 国内直连 raw.githubusercontent 很慢（255KB 要几十秒），优先走加速站，失败再退回直连
+const INDEX_URLS = [
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
+  "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
+];
 let indexCache = null; // null=没加载过，false=加载失败，数组=索引
 
 function compact(text) {
@@ -221,17 +226,21 @@ let indexMeta = { cover_base: "https://p3-novel.byteimg.com/novel-pic/", cover_t
 
 function indexList() {
   if (indexCache !== null) return indexCache || null;
-  try {
-    const data = JSON.parse(fetchText(INDEX_URL));
-    if (data && data.cover_base) indexMeta = { cover_base: data.cover_base, cover_tail: data.cover_tail || "" };
-    const rows = data && Array.isArray(data.items) ? data.items : [];
-    indexCache = rows.map((row) => ({ id: String(row[0]), name: String(row[1] || ""), pic: picOf(row[2]), mark: String(row[3] || "") }));
-    log("索引已加载：" + indexCache.length + " 条");
-  } catch (e) {
-    log("索引加载失败：" + e);
-    indexCache = false;
+  for (const url of INDEX_URLS) {
+    try {
+      const data = JSON.parse(fetchText(url));
+      if (data && data.cover_base) indexMeta = { cover_base: data.cover_base, cover_tail: data.cover_tail || "" };
+      const rows = data && Array.isArray(data.items) ? data.items : [];
+      if (!rows.length) continue;
+      indexCache = rows.map((row) => ({ id: String(row[0]), name: String(row[1] || ""), pic: picOf(row[2]), mark: String(row[3] || "") }));
+      log("索引已加载：" + indexCache.length + " 条（" + url.slice(0, 30) + "…）");
+      return indexCache;
+    } catch (e) {
+      log("索引地址失败：" + e);
+    }
   }
-  return indexCache || null;
+  indexCache = false;
+  return null;
 }
 
 function vodFromIndex(item) {
