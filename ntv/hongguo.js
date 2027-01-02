@@ -163,6 +163,17 @@ export function categoryContent(tid, pg, filter, extend) {
 
 export function detailContent(ids) {
   const id = String(Array.isArray(ids) ? ids[0] : ids || "").trim();
+  if (id === "help") {
+    const text = "红果官网的站内搜索接口受字节 sdk-glue 签名保护，浏览器之外直连一律返回 444，"
+      + "所以这个插件只能用官网公开的目录（三个剧种分类各 800 条 + 全部分类 + 榜单，共约 2400 部）做剧名匹配。"
+      + "\n\n想找目录里没有的剧，把手机 App 里该剧的分享链接、或官网 detail 地址里的 series_id 粘到搜索框，"
+      + "形如 7587348570550832152 或 https://hongguoduanju.com/detail?series_id=7587348570550832152 ，即可直达。";
+    return { list: [{
+      vod_id: "help", vod_name: "关于搜索范围", vod_pic: "", vod_remarks: "说明", vod_year: "",
+      vod_area: "", vod_lang: "", vod_actor: "", vod_director: "", vod_content: text, vod_tag: "",
+      vod_play_from: PLAY_FROM, vod_play_url: "",
+    }] };
+  }
   if (!/^\d+$/.test(id)) return { list: [] };
   const page = pageOf(routerData(fetchText(BASE + "/detail?series_id=" + id)));
   const sd = page.seriesDetail || {};
@@ -193,11 +204,86 @@ export function detailContent(ids) {
   return { list: [vod] };
 }
 
-export function searchContent(key, quick, pg) {
-  const word = String(key || "").trim();
-  // 官网搜索接口走字节安全 SDK 签名，直连返回 444，这里退化为榜单标题匹配
-  if (!word || quick) return { list: [], page: 1, pagecount: 1, limit: 20, total: 0 };
-  const page = Math.max(1, Number(pg) || 1);
+const INDEX_URL = "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json";
+let indexCache = null; // null=没加载过，false=加载失败，数组=索引
+
+function compact(text) {
+  return String(text || "").replace(/[\s\u3000·:：,，.。!！?？'"“”‘’()（）\[\]【】-]/g, "");
+}
+
+function picOf(key) {
+  if (!key) return "";
+  if (key.indexOf("http") === 0) return key;
+  return indexMeta.cover_base + key + indexMeta.cover_tail;
+}
+
+let indexMeta = { cover_base: "https://p3-novel.byteimg.com/novel-pic/", cover_tail: "~tplv-shrink:640:0.image" };
+
+function indexList() {
+  if (indexCache !== null) return indexCache || null;
+  try {
+    const data = JSON.parse(fetchText(INDEX_URL));
+    if (data && data.cover_base) indexMeta = { cover_base: data.cover_base, cover_tail: data.cover_tail || "" };
+    const rows = data && Array.isArray(data.items) ? data.items : [];
+    indexCache = rows.map((row) => ({ id: String(row[0]), name: String(row[1] || ""), pic: picOf(row[2]), mark: String(row[3] || "") }));
+    log("索引已加载：" + indexCache.length + " 条");
+  } catch (e) {
+    log("索引加载失败：" + e);
+    indexCache = false;
+  }
+  return indexCache || null;
+}
+
+function vodFromIndex(item) {
+  return {
+    vod_id: item.id,
+    vod_name: item.name,
+    vod_pic: item.pic,
+    vod_remarks: item.mark,
+    vod_year: "",
+    vod_area: "内地",
+    vod_lang: "国语",
+    vod_actor: "",
+    vod_director: "",
+    vod_content: "",
+    vod_tag: "",
+    vod_play_from: PLAY_FROM,
+    vod_play_url: "",
+  };
+}
+
+// 允许直接粘剧集 ID 或官网链接：站内搜索接口有签名，拿不到时这是唯一能定位任意一部剧的办法
+function directId(word) {
+  const text = String(word || "");
+  if (/^\d{15,25}$/.test(text.trim())) return text.trim();
+  let match = text.match(/series_id=(\d{8,25})/);
+  if (match) return match[1];
+  match = text.match(/\/player\/(\d{8,25})/);
+  if (match) return match[1];
+  match = text.match(/\/detail\/(\d{8,25})/);
+  if (match) return match[1];
+  return "";
+}
+
+function helpVod() {
+  return {
+    vod_id: "help",
+    vod_name: "没搜到？粘剧集ID或链接直达",
+    vod_pic: "",
+    vod_remarks: "点进来看说明",
+    vod_year: "",
+    vod_area: "",
+    vod_lang: "",
+    vod_actor: "",
+    vod_director: "",
+    vod_content: "",
+    vod_tag: "",
+    vod_play_from: PLAY_FROM,
+    vod_play_url: "",
+  };
+}
+
+function boardFallback(word) {
   const seen = new Set();
   const hits = [];
   for (const board of BOARDS) {
@@ -212,11 +298,41 @@ export function searchContent(key, quick, pg) {
       for (const vod of rows) {
         if (seen.has(vod.vod_id)) continue;
         seen.add(vod.vod_id);
-        if (vod.vod_name.indexOf(word) >= 0) hits.push(vod);
+        if (compact(vod.vod_name).indexOf(compact(word)) >= 0) hits.push(vod);
       }
     }
   }
-  return { list: hits, page, pagecount: 1, limit: 20, total: hits.length };
+  return hits;
+}
+
+export function searchContent(key, quick, pg) {
+  const word = String(key || "").trim();
+  const page = Math.max(1, Number(pg) || 1);
+  const empty = { list: [], page: page, pagecount: 1, limit: 20, total: 0 };
+  if (!word) return empty;
+
+  const direct = directId(word);
+  if (direct) {
+    const vod = vodFromIndex({ id: direct, name: word, pic: "", mark: "" });
+    vod.vod_name = /^\d+$/.test(word) ? "剧集 " + direct : word;
+    return { list: [vod], page: 1, pagecount: 1, limit: 20, total: 1 };
+  }
+
+  const needle = compact(word);
+  let hits = [];
+  const rows = indexList();
+  if (rows) {
+    for (const item of rows) {
+      if (compact(item.name).indexOf(needle) >= 0) hits.push(vodFromIndex(item));
+    }
+  } else {
+    hits = boardFallback(word);
+  }
+
+  const start = (page - 1) * 20;
+  const list = hits.slice(start, start + 20);
+  if (!list.length && page === 1) list.push(helpVod());
+  return { list, page, pagecount: Math.max(1, Math.ceil(hits.length / 20)), limit: 20, total: hits.length };
 }
 
 export function playerContent(flag, id) {
