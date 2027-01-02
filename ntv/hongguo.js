@@ -204,11 +204,13 @@ export function detailContent(ids) {
   return { list: [vod] };
 }
 
-// 国内直连 raw.githubusercontent 很慢（255KB 要几十秒），优先走加速站，失败再退回直连
+// 站点脚本本身就从 raw 拉，raw 在盒子网络上是被验证可达的通道，所以索引优先直连 raw；
+// gh-proxy/jsDelivr 只作备用（部分宽带会拦这些加速站的域名，反而卡住几十秒）
 const INDEX_URLS = [
+  "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
   "https://gh-proxy.com/https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
   "https://gh-proxy.org/https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
-  "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
+  "https://cdn.jsdelivr.net/gh/ccmjzhao/zwq@main/ntv/hongguo-index.json",
 ];
 let indexCache = null; // null=没加载过，false=加载失败，数组=索引
 
@@ -224,19 +226,39 @@ function picOf(key) {
 
 let indexMeta = { cover_base: "https://p3-novel.byteimg.com/novel-pic/", cover_tail: "~tplv-shrink:640:0.image" };
 
+// 兼容两种索引：v1 = [id, 名称, 封面哈希, 备注]，v2 = [id, 名称, 备注]（v2 更小，首搜更快）
+function parseIndex(data) {
+  const rows = data && Array.isArray(data.items) ? data.items : [];
+  if (!rows.length) return null;
+  const v2 = Number(data.v) >= 2;
+  if (data.cover_base) indexMeta = { cover_base: data.cover_base, cover_tail: data.cover_tail || "" };
+  const out = [];
+  for (let i = 0; i < rows.length; i++) {
+    const row = rows[i] || [];
+    if (!row.length) continue;
+    out.push({
+      id: String(row[0]),
+      name: String(row[1] || ""),
+      pic: v2 ? "" : picOf(row[2]),
+      mark: String(v2 ? row[2] || "" : row[3] || ""),
+    });
+  }
+  return out.length ? out : null;
+}
+
 function indexList() {
   if (indexCache !== null) return indexCache || null;
-  for (const url of INDEX_URLS) {
+  for (let i = 0; i < INDEX_URLS.length; i++) {
+    const url = INDEX_URLS[i];
+    const t0 = Date.now();
     try {
-      const data = JSON.parse(fetchText(url));
-      if (data && data.cover_base) indexMeta = { cover_base: data.cover_base, cover_tail: data.cover_tail || "" };
-      const rows = data && Array.isArray(data.items) ? data.items : [];
-      if (!rows.length) continue;
-      indexCache = rows.map((row) => ({ id: String(row[0]), name: String(row[1] || ""), pic: picOf(row[2]), mark: String(row[3] || "") }));
-      log("索引已加载：" + indexCache.length + " 条（" + url.slice(0, 30) + "…）");
+      const rows = parseIndex(JSON.parse(fetchText(url)));
+      if (!rows) continue;
+      indexCache = rows;
+      log("索引已加载：" + rows.length + " 条，耗时 " + (Date.now() - t0) + "ms（" + url.slice(0, 42) + "）");
       return indexCache;
     } catch (e) {
-      log("索引地址失败：" + e);
+      log("索引地址失败（" + (Date.now() - t0) + "ms）：" + url.slice(0, 42) + " " + e);
     }
   }
   indexCache = false;
@@ -331,8 +353,8 @@ export function searchContent(key, quick, pg) {
   let hits = [];
   const rows = indexList();
   if (rows) {
-    for (const item of rows) {
-      if (compact(item.name).indexOf(needle) >= 0) hits.push(vodFromIndex(item));
+    for (let i = 0; i < rows.length; i++) {
+      if (compact(rows[i].name).indexOf(needle) >= 0) hits.push(vodFromIndex(rows[i]));
     }
   } else {
     hits = boardFallback(word);

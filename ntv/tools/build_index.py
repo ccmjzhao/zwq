@@ -99,8 +99,7 @@ def add(items, row):
         return
     if sid in items:
         return
-    items[sid] = [sid, name, cover_key(row.get("series_cover") or row.get("cover") or ""),
-                  (row.get("episode_right_text") or "").strip()]
+    items[sid] = [sid, name, (row.get("episode_right_text") or "").strip()]
 
 
 def crawl_category(items, source):
@@ -157,11 +156,10 @@ def main():
         crawl_board(items, board)
 
     rows = sorted(items.values(), key=lambda item: item[1])
+    # v2：只留 id/名称/备注，丢掉封面哈希——体积从 255KB 降到 170KB，盒子首搜更快
     payload = {
-        "v": 1,
+        "v": 2,
         "built": time.strftime("%Y-%m-%dT%H:%M:%S+08:00", time.localtime()),
-        "cover_base": "https://p3-novel.byteimg.com/novel-pic/",
-        "cover_tail": "~tplv-shrink:640:0.image",
         "count": len(rows),
         "items": rows,
     }
