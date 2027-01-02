@@ -31,11 +31,11 @@ function fetchText(url) {
   if (b && b.request) {
     const res = JSON.parse(b.request(url, JSON.stringify({ method: "GET", headers })));
     if (res && res.code && res.code >= 400) throw new Error("HTTP " + res.code + " " + url);
-    return res.content ?? "";
+    return res.content == null ? "" : res.content;
   }
   if (typeof globalThis.req === "function") {
     const res = globalThis.req(url, { headers });
-    return res && res.content != null ? res.content : String(res ?? "");
+    return res && res.content != null ? res.content : String(res == null ? "" : res);
   }
   throw new Error("缺少宿主网络桥（NtvCjsBridge.request）");
 }
