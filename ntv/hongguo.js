@@ -207,10 +207,10 @@ export function detailContent(ids) {
 // 站点脚本本身就从 raw 拉，raw 在盒子网络上是被验证可达的通道，所以索引优先直连 raw；
 // gh-proxy/jsDelivr 只作备用（部分宽带会拦这些加速站的域名，反而卡住几十秒）
 const INDEX_URLS = [
+  "https://raw.githubusercontent.com/ccmjzhao/zwq/refs/heads/main/ntv/hongguo-index.json",
   "https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
-  "https://gh-proxy.org/https://raw.githubusercontent.com/ccmjzhao/zwq/main/ntv/hongguo-index.json",
-  "https://cdn.jsdelivr.net/gh/ccmjzhao/zwq@main/ntv/hongguo-index.json",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ccmjzhao/zwq/refs/heads/main/ntv/hongguo-index.json",
+  "https://gh-proxy.org/https://raw.githubusercontent.com/ccmjzhao/zwq/refs/heads/main/ntv/hongguo-index.json",
 ];
 let indexCache = null; // null=没加载过，false=加载失败，数组=索引
 
